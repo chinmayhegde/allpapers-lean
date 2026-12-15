@@ -1,0 +1,13 @@
+✔ [2059/2064] Built Papers.Core
+✔ [2060/2064] Built Papers.Attention.Arithmetic
+✔ [2061/2064] Built Papers.Attention.Blocks
+✔ [2062/2064] Built Papers.Attention.Main
+✔ [2063/2064] Built Papers
+Build completed successfully.
+AUDIT Papers.Core 8
+AUDIT Papers.Attention.Blocks 10
+AUDIT Papers.Attention.Arithmetic 37
+AUDIT Papers.Attention.Main 70
+AUDIT Papers 0
+Checked 125 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 5 Lean modules compiled and audited.

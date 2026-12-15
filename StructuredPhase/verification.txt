@@ -1,0 +1,83 @@
+✔ [2536/2584] Built Papers.Core
+✔ [2540/2584] Built Papers.Graph.Audit
+✔ [2541/2584] Built Papers.Rate
+✔ [2542/2584] Built Papers.Graph.Events
+✔ [2543/2584] Built Papers.Graph.Growth.Forest
+✔ [2544/2584] Built Papers.ModelCS.Deterministic
+✔ [2545/2584] Built Papers.Graph.Boost
+✔ [2548/2584] Built Papers.Ball
+✔ [2549/2584] Built Papers.Graph.Search
+✔ [2550/2584] Built Papers.Graph.Growth.Expand
+✔ [2552/2584] Built Papers.Graph.Heap
+✔ [2553/2584] Built Papers.Graph.Growth.Charge
+✔ [2554/2584] Built Papers.ModelCS.Solver
+✔ [2555/2584] Built Papers.Restricted
+✔ [2556/2584] Built Papers.Graph.Growth.Net
+✔ [2558/2584] Built Papers.Graph.Dual
+✔ [2559/2584] Built Papers.Graph.Runtime
+✔ [2561/2584] Built Papers.Graph.Growth.Prune
+✔ [2562/2584] Built Papers.Graph.Growth.Algorithm
+✔ [2563/2584] Built Papers.ApproxModels.Main
+✔ [2564/2584] Built Papers.Graph.Growth.Gaussian
+✔ [2565/2584] Built Papers.Graph.Growth.Progress
+✔ [2566/2584] Built Papers.Graph.Recovery
+✔ [2567/2584] Built Papers.Graph.Forest
+✔ [2568/2584] Built Papers.Graph.Tour
+✔ [2569/2584] Built Papers.Graph.Cuts
+✔ [2570/2584] Built Papers.Graph.Decoder
+✔ [2571/2584] Built Papers.Graph.Coding
+✔ [2572/2584] Built Papers.Graph.Certified
+✔ [2573/2584] Built Papers.Graph.Sampling
+✔ [2574/2584] Built Papers.Graph.Growth.Recovery
+✔ [2575/2584] Built Papers.Graph.Growth.Uniform
+✔ [2576/2584] Built Papers.Graph.Growth.IID
+✔ [2577/2584] Built Papers.ModelCS.Random
+✔ [2578/2584] Built Papers.Embedding
+✔ [2579/2584] Built Papers.Phase.Moment
+✔ [2580/2584] Built Papers.Phase.Local
+✔ [2581/2584] Built Papers.Phase.Iteration
+✔ [2582/2584] Built Papers.StructuredPhase.Main
+✔ [2583/2584] Built Papers
+Build completed successfully.
+AUDIT Papers.Core 8
+AUDIT Papers.Graph.Boost 33
+AUDIT Papers.Graph.Growth.Gaussian 17
+AUDIT Papers.Ball 4
+AUDIT Papers.Graph.Growth.Net 7
+AUDIT Papers.Graph.Growth.Forest 59
+AUDIT Papers.Graph.Growth.Charge 20
+AUDIT Papers.Graph.Growth.Expand 10
+AUDIT Papers.Graph.Growth.Prune 19
+AUDIT Papers.Graph.Growth.Algorithm 29
+AUDIT Papers.Graph.Growth.Progress 22
+AUDIT Papers.ModelCS.Deterministic 18
+AUDIT Papers.Restricted 16
+AUDIT Papers.ApproxModels.Main 16
+AUDIT Papers.Graph.Recovery 11
+AUDIT Papers.Graph.Audit 21
+AUDIT Papers.Graph.Search 50
+AUDIT Papers.Graph.Forest 108
+AUDIT Papers.Graph.Decoder 16
+AUDIT Papers.Graph.Dual 94
+AUDIT Papers.Graph.Cuts 126
+AUDIT Papers.Graph.Tour 47
+AUDIT Papers.Graph.Events 60
+AUDIT Papers.Graph.Heap 82
+AUDIT Papers.Graph.Runtime 75
+AUDIT Papers.Graph.Certified 38
+AUDIT Papers.Graph.Growth.Recovery 31
+AUDIT Papers.Graph.Coding 49
+AUDIT Papers.Graph.Sampling 6
+AUDIT Papers.Graph.Growth.Uniform 15
+AUDIT Papers.Graph.Growth.IID 17
+AUDIT Papers.Embedding 18
+AUDIT Papers.Phase.Moment 13
+AUDIT Papers.Phase.Local 19
+AUDIT Papers.Rate 2
+AUDIT Papers.Phase.Iteration 11
+AUDIT Papers.ModelCS.Solver 19
+AUDIT Papers.ModelCS.Random 8
+AUDIT Papers.StructuredPhase.Main 6
+AUDIT Papers 0
+Checked 1220 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 40 Lean modules compiled and audited.

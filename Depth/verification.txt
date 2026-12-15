@@ -1,0 +1,11 @@
+✔ [2533/2537] Built Papers.Noise
+✔ [2534/2537] Built Papers.Core
+✔ [2535/2537] Built Papers.Depth.Main
+✔ [2536/2537] Built Papers
+Build completed successfully.
+AUDIT Papers.Noise 4
+AUDIT Papers.Core 8
+AUDIT Papers.Depth.Main 7
+AUDIT Papers 0
+Checked 19 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 4 Lean modules compiled and audited.

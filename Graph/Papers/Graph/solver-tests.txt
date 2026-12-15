@@ -1,0 +1,13 @@
+n=2 reverse=False all_stale=20 outer_extractions=44
+n=2 reverse=True all_stale=20 outer_extractions=44
+n=4 reverse=False all_stale=92 outer_extractions=192
+n=4 reverse=True all_stale=92 outer_extractions=192
+n=8 reverse=False all_stale=392 outer_extractions=811
+n=8 reverse=True all_stale=392 outer_extractions=811
+n=16 reverse=False all_stale=1744 outer_extractions=3753
+n=16 reverse=True all_stale=1744 outer_extractions=3753
+n=32 reverse=False all_stale=7840 outer_extractions=15991
+n=32 reverse=True all_stale=7840 outer_extractions=15991
+n=64 reverse=False all_stale=33024 outer_extractions=68105
+n=64 reverse=True all_stale=33024 outer_extractions=68105
+Passed 8413 comparisons to exhaustive optima and 12 scaling cases.

@@ -1,0 +1,27 @@
+✔ [2514/2526] Built Papers.Core
+✔ [2515/2526] Built Papers.Consensus.Objectives
+✔ [2516/2526] Built Papers.Consensus.Descent
+✔ [2517/2526] Built Papers.Kaczmarz.Gap
+✔ [2518/2526] Built Papers.Kaczmarz.Hilbert
+✔ [2519/2526] Built Papers.Kaczmarz.Pool
+✔ [2520/2526] Built Papers.Kaczmarz.Powers
+✔ [2521/2526] Built Papers.Consensus.Mixing
+✔ [2522/2526] Built Papers.Consensus.Agreement
+✔ [2523/2526] Built Papers.Consensus.Lyapunov
+✔ [2524/2526] Built Papers.Consensus.Main
+✔ [2525/2526] Built Papers
+Build completed successfully.
+AUDIT Papers.Core 8
+AUDIT Papers.Kaczmarz.Hilbert 19
+AUDIT Papers.Kaczmarz.Gap 1
+AUDIT Papers.Kaczmarz.Pool 30
+AUDIT Papers.Kaczmarz.Powers 10
+AUDIT Papers.Consensus.Descent 13
+AUDIT Papers.Consensus.Mixing 21
+AUDIT Papers.Consensus.Agreement 10
+AUDIT Papers.Consensus.Objectives 4
+AUDIT Papers.Consensus.Lyapunov 16
+AUDIT Papers.Consensus.Main 60
+AUDIT Papers 0
+Checked 192 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 12 Lean modules compiled and audited.

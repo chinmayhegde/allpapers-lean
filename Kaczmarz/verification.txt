@@ -1,0 +1,37 @@
+✔ [2516/2533] Built Papers.Core
+✔ [2517/2533] Built Papers.Rate
+✔ [2518/2533] Built Papers.Kaczmarz.Rows
+✔ [2519/2533] Built Papers.Kaczmarz.Gap
+✔ [2520/2533] Built Papers.Kaczmarz.Hilbert
+✔ [2521/2533] Built Papers.Kaczmarz.Tree
+✔ [2522/2533] Built Papers.Kaczmarz.Contraction
+✔ [2523/2533] Built Papers.Kaczmarz.Pool
+✔ [2524/2533] Built Papers.Kaczmarz.Propagation
+✔ [2525/2533] Built Papers.Kaczmarz.Instability
+✔ [2526/2533] Built Papers.Kaczmarz.LeastSquares
+✔ [2527/2533] Built Papers.Kaczmarz.Powers
+✔ [2528/2533] Built Papers.Kaczmarz.Network
+✔ [2529/2533] Built Papers.Kaczmarz.Consistent
+✔ [2530/2533] Built Papers.Kaczmarz.RowFormula
+✔ [2531/2533] Built Papers.Kaczmarz.Main
+✔ [2532/2533] Built Papers
+Build completed successfully.
+AUDIT Papers.Core 8
+AUDIT Papers.Kaczmarz.Tree 59
+AUDIT Papers.Kaczmarz.Hilbert 19
+AUDIT Papers.Kaczmarz.Propagation 26
+AUDIT Papers.Kaczmarz.Gap 1
+AUDIT Papers.Kaczmarz.Pool 30
+AUDIT Papers.Kaczmarz.Powers 10
+AUDIT Papers.Kaczmarz.Network 18
+AUDIT Papers.Kaczmarz.Consistent 2
+AUDIT Papers.Kaczmarz.RowFormula 6
+AUDIT Papers.Kaczmarz.Instability 108
+AUDIT Papers.Kaczmarz.Rows 7
+AUDIT Papers.Rate 2
+AUDIT Papers.Kaczmarz.Contraction 43
+AUDIT Papers.Kaczmarz.LeastSquares 44
+AUDIT Papers.Kaczmarz.Main 12
+AUDIT Papers 0
+Checked 395 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 17 Lean modules compiled and audited.
