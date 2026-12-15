@@ -15,3 +15,4 @@ import Papers.SingleIndex.CodedMetric
 import Papers.SingleIndex.Embedding
 import Papers.SingleIndex.JointEmbedding
 import Papers.SingleIndex.Guarantees
+import Papers.SingleIndex.Spike

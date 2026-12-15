@@ -1,12 +1,20 @@
 # Independent Lean projects
 
-Revision `af0c9f8` includes 21 separately checked projects. Every folder contains the local proofs it uses. Fetch the locked Mathlib dependencies with `lake exe cache get` and run `python3 scripts/check_paper.py` in that folder.
+Each of the 21 paper folders builds independently against the pinned Lean 4.19.0 and Mathlib versions. Run `lake exe cache get` and `python3 scripts/check_paper.py` inside any paper folder. No sibling project is required.
 
-The source comparison lists 21 direct matches, 125 partial results, 10 corrections, 3 refutations and 110 unmapped statements. No paper is certified complete as printed. Open the folder for original sources, theorem coverage and limitations.
+## Source coverage
 
-Each paper has its own source tree, aggregate import, version lock and verification log. The project builds used separate output directories. The dependency cache was shared. The kernel audit checked every safe project declaration, including generated helpers. Only the three canonical axioms were allowed.
+32 direct · 131 partial · 14 corrected · 3 refuted · 89 open
 
-Counts in this table include copies of shared proofs. The fingerprint covers the local Lean sources and pinned project configuration. This table certifies build coverage only.
+These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [SingleIndex update](SingleIndex/Papers/SingleIndex/README.md) extends the independent export at `af0c9f8`. The [statement map](SingleIndex/Coverage.md) now links all 26 surveyed labels to proofs, including two counterexamples for unrestricted process bounds. The [estimator guarantees](SingleIndex/Papers/SingleIndex/Guarantees.lean) apply to an orthonormal-column design with nonzero rows and explicit sample conditions.
+
+## Build and dependency checks
+
+The paper audit checks every safe project declaration, including generated helpers. The only permitted transitive axioms are `propext`, `Classical.choice` and `Quot.sound`. The table counts copies of shared proofs in different projects.
+
+Run `python3 scripts/check_index.py` at the repository root to compare sources, pinned configuration, stored audit logs, and coverage counts against this index. Add `--build` to rerun all 21 paper checks using their individual environments. Only the latter command invokes Lean. The [index checker](scripts/check_index.py) also defines the SHA-256 fingerprint used below.
 
 | Paper | Modules | Audited declarations | Build | SHA-256 prefix |
 | --- | ---: | ---: | --- | --- |
@@ -29,5 +37,5 @@ Counts in this table include copies of shared proofs. The fingerprint covers the
 | [Active Learning for Single Neuron Models with Lipschitz Non-Linearities](Neuron/README.md) | 38 | 1,201 | Pass | `13881ece5f45c4fe` |
 | [On The Computational Complexity of Self-Attention](Attention/README.md) | 5 | 125 | Pass | `da30729f20c747cc` |
 | [On The Fine-Grained Hardness of Inverting Generative Models](Inversion/README.md) | 3 | 49 | Pass | `75d76b9ce3699b9c` |
-| [Agnostic Active Learning of Single Index Models with Linear Sample Complexity](SingleIndex/README.md) | 39 | 1,208 | Pass | `05477dd43e0965bb` |
+| [Agnostic Active Learning of Single Index Models with Linear Sample Complexity](SingleIndex/README.md) | 76 | 1,941 | Pass | `4ef8d7a0061094a2` |
 | [Query Efficient Structured Matrix Learning](MatrixQueries/README.md) | 35 | 1,160 | Pass | `71ce7538428c916c` |

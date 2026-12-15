@@ -4,31 +4,35 @@
 
 [Agnostic Active Learning of Single Index Models with Linear Sample Complexity](Papers/SingleIndex/README.md)
 
+11 direct · 11 partial · 4 corrected · 0 refuted · 0 open
+
+Direct entries use the mathematical formulation indicated in the scope column. Corrected entries prove a modified claim. Partial entries identify the remaining differences. See the [proof notes](Papers/SingleIndex/README.md) for the precise hypotheses and sample conditions.
+
 | Source | Status | Related Lean proof | Scope |
 | --- | --- | --- | --- |
-| [Theorem 1 · p. 2](https://arxiv.org/pdf/2405.09312#page=2) | partial | [constrained_guarantee](Papers/Neuron/Main.lean#L201) | Isometric design and constrained estimator |
-| [Theorem 2 · p. 3](https://arxiv.org/pdf/2405.09312#page=3) | partial | [guarantee](Papers/Neuron/Estimation.lean#L259) | Regularized ERM with quadratic dependence on dimension, see also oracle |
-| [Theorem 3 · p. 4](https://arxiv.org/pdf/2405.09312#page=4) | partial | [finite_class](Papers/SingleIndex/Main.lean#L54) | Finite joint class, no uniform chaining over all links |
-| [Lemma 6 · p. 8](https://arxiv.org/pdf/2405.09312#page=8) | open | — | — |
-| [Lemma 7 · p. 8](https://arxiv.org/pdf/2405.09312#page=8) | partial | [uniform](Papers/Leverage.lean#L38) | Normalized leverage embedding with extra dimension factor |
-| [Lemma 8 · p. 9](https://arxiv.org/pdf/2405.09312#page=9) | open | — | — |
-| [Lemma 22 · p. 27](https://arxiv.org/pdf/2405.09312#page=27) | open | — | — |
-| [Lemma 9 · p. 18](https://arxiv.org/pdf/2405.09312#page=18) | partial | [net](Papers/Ball.lean#L65) | Euclidean ball only |
-| [Lemma 10 · p. 18](https://arxiv.org/pdf/2405.09312#page=18) | open | — | — |
-| [Lemma 11 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | open | — | — |
-| [Lemma 12 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | open | — | — |
-| [Lemma 13 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | open | — | — |
-| [Corollary 14 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | open | — | — |
-| [Lemma 15 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | open | — | — |
-| [Lemma 16 · p. 20](https://arxiv.org/pdf/2405.09312#page=20) | open | — | — |
-| [Lemma 17 · p. 20](https://arxiv.org/pdf/2405.09312#page=20) | open | — | — |
-| [Lemma 18 · p. 20](https://arxiv.org/pdf/2405.09312#page=20) | open | — | — |
-| [Lemma 19 · p. 21](https://arxiv.org/pdf/2405.09312#page=21) | open | — | — |
-| [Lemma 20 · p. 24](https://arxiv.org/pdf/2405.09312#page=24) | open | — | — |
-| [Lemma 21 · p. 26](https://arxiv.org/pdf/2405.09312#page=26) | open | — | — |
-| [Corollary 23 · p. 27](https://arxiv.org/pdf/2405.09312#page=27) | open | — | — |
-| [Lemma 24 · p. 27](https://arxiv.org/pdf/2405.09312#page=27) | open | — | — |
-| [Lemma 25 · p. 35](https://arxiv.org/pdf/2405.09312#page=35) | open | — | — |
-| [Lemma 26 · p. 36](https://arxiv.org/pdf/2405.09312#page=36) | open | — | — |
-| [Corollary 27 · p. 36](https://arxiv.org/pdf/2405.09312#page=36) | open | — | — |
-| [Lemma 28 · p. 37](https://arxiv.org/pdf/2405.09312#page=37) | open | — | — |
+| [Theorem 1 · p. 2](https://arxiv.org/pdf/2405.09312#page=2) | partial | [fixed_guarantee](Papers/SingleIndex/Guarantees.lean#L24) | Alternative estimator for an isometry on the support of the row law. The earlier constrained result is also available in Neuron. |
+| [Theorem 2 · p. 3](https://arxiv.org/pdf/2405.09312#page=3) | partial | [fixed_guarantee](Papers/SingleIndex/Guarantees.lean#L24) | 99% fixed-link guarantee under an explicit sample inequality. Orthonormal columns and nonzero rows, with no construction of the minimizer or reduction to the printed rate. |
+| [Theorem 3 · p. 4](https://arxiv.org/pdf/2405.09312#page=4) | partial | [joint_guarantee](Papers/SingleIndex/Guarantees.lean#L39) | 99% joint guarantee for the full link class. Explicit cutoff and resolution parameters, with a different sample condition. |
+| [Lemma 6 · p. 8](https://arxiv.org/pdf/2405.09312#page=8) | partial | [fixed_embedding](Papers/SingleIndex/Embedding.lean#L120) | Uniform fixed-link embedding on a weight ball. The first-moment proof gives a weaker dependence on confidence. |
+| [Lemma 7 · p. 8](https://arxiv.org/pdf/2405.09312#page=8) | partial | [rms_bound](Papers/SingleIndex/Embedding.lean#L100) | A second-moment estimate of the sampled operator norm. The identity case of fixed_embedding gives additive control on a ball. The sharp two-sided relative rate remains open. |
+| [Lemma 8 · p. 9](https://arxiv.org/pdf/2405.09312#page=9) | partial | [joint_embedding](Papers/SingleIndex/JointEmbedding.lean#L99) | Uniform random-sample embedding for all link and weight pairs. The scalar budget differs from the printed logarithmic dependence. |
+| [Lemma 9 · p. 18](https://arxiv.org/pdf/2405.09312#page=18) | partial | [lemma9](Papers/SingleIndex/Volumetric.lean#L71) | Internal covers in any finite-dimensional norm. The identification of a general symmetric convex body with its gauge unit ball is not formalized. |
+| [Lemma 10 · p. 18](https://arxiv.org/pdf/2405.09312#page=18) | partial | [lemma10](Papers/SingleIndex/Volumetric.lean#L43) | Internal recentering for totally bounded subsets in an arbitrary finite-dimensional norm, with the same gauge limitation as Lemma 9. |
+| [Lemma 11 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | direct | [lemma11](Papers/SingleIndex/Bernoulli.lean#L87) · [centered](Papers/SingleIndex/Bernoulli.lean#L49) | Centered independent fair signs with the Euclidean increment bound, including zero pseudodistance. |
+| [Lemma 12 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | corrected | [lemma12](Papers/SingleIndex/Dudley.lean#L132) · [no_unrestricted_expectation](Papers/SingleIndex/Spike.lean#L53) | Bounded continuous paths, integrable coordinates and finite entropy integral. A random spike refutes the unrestricted version. |
+| [Lemma 13 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | corrected | [lemma13](Papers/SingleIndex/Chaining.lean#L168) · [no_absolute_tail](Papers/SingleIndex/Offset.lean#L45) | Anchored tail. A three-atom offset on a singleton refutes the printed absolute tail for every universal constant. |
+| [Corollary 14 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | corrected | [corollary14](Papers/SingleIndex/Finite.lean#L67) · [corollary14_signs](Papers/SingleIndex/Finite.lean#L90) | Insert expectation. The second estimate holds for the linear sign process with a zero anchor. |
+| [Lemma 15 · p. 19](https://arxiv.org/pdf/2405.09312#page=19) | direct | [lemma15](Papers/SingleIndex/Sudakov.lean#L144) | Dual Sudakov in the support metric of a bounded symmetric set. The Gaussian mean is a normalized density integral. |
+| [Lemma 16 · p. 20](https://arxiv.org/pdf/2405.09312#page=20) | direct | [lemma16](Papers/SingleIndex/Products.lean#L94) · [mix_nonneg](Papers/SingleIndex/ClassBound.lean#L11) | Weighted sum of pseudometrics with internal centers, factor 4. The extension allows zero coefficients. |
+| [Lemma 17 · p. 20](https://arxiv.org/pdf/2405.09312#page=20) | direct | [lemma17](Papers/SingleIndex/Products.lean#L102) | Tensor product with summed distance, factor 2. Both entropy integrals are finite. |
+| [Lemma 18 · p. 20](https://arxiv.org/pdf/2405.09312#page=20) | direct | [lemma18](Papers/SingleIndex/Symmetry.lean#L162) · [transfer](Papers/SingleIndex/SignCube.lean#L74) | All positive integer moments, factor 2 to the moment order. General bounded classes sampled from a finite product law. |
+| [Lemma 19 · p. 21](https://arxiv.org/pdf/2405.09312#page=21) | direct | [lemma19](Papers/SingleIndex/ProcessMetric.lean#L115) · [two_links](Papers/SingleIndex/ProcessMetric.lean#L92) | Squared-difference increments in the normalized row coordinates. The second proof permits distinct links. |
+| [Lemma 20 · p. 24](https://arxiv.org/pdf/2405.09312#page=24) | direct | [lemma20](Papers/SingleIndex/Moments.lean#L43) | Failure probability at most δ for 0 < δ < 1/2, stronger than the printed 1 − δ. Uses integer moments. |
+| [Lemma 21 · p. 26](https://arxiv.org/pdf/2405.09312#page=26) | partial | [lemma21_conditional](Papers/SingleIndex/NetChaining.lean#L76) · [joint_first](Papers/SingleIndex/JointEmbedding.lean#L84) | General conditional chaining plus an unconditional first moment for the constructed cover. The full random-net statement at the paper’s rate remains open. |
+| [Lemma 22 · p. 27](https://arxiv.org/pdf/2405.09312#page=27) | direct | [lemma22](Papers/SingleIndex/Decomposition.lean#L192) | Both uniform estimates, for any cutoff set and normalized rows. The one-link distances have explicit constant factors. |
+| [Corollary 23 · p. 27](https://arxiv.org/pdf/2405.09312#page=27) | partial | [corollary23_conditional](Papers/SingleIndex/Joint.lean#L50) · [joint_rows](Papers/SingleIndex/Conditional.lean#L86) | Conditional result with the two simplified distances. Random samples are handled for a specific internal cover with an explicit operator estimate. |
+| [Lemma 24 · p. 27](https://arxiv.org/pdf/2405.09312#page=27) | partial | [internal_net](Papers/SingleIndex/LinkCover.lean#L67) · [link_entropy](Papers/SingleIndex/ClassBound.lean#L62) · [envelope_average](Papers/SingleIndex/Averages.lean#L79) | Internal log-coordinate net, size bound and expected error estimates. The operator estimate uses a different sample condition for parts (ii) and (iii). |
+| [Lemma 25 · p. 35](https://arxiv.org/pdf/2405.09312#page=35) | corrected | [lemma25](Papers/SingleIndex/Grid.lean#L126) | Nonuniform linear interpolation on increasing grids. Use the discrete distance from Lemma 22, zero for equal codes. Page 35 interchanges the values. |
+| [Lemma 26 · p. 36](https://arxiv.org/pdf/2405.09312#page=36) | direct | [lemma26](Papers/SingleIndex/Interpolation.lean#L116) · [node](Papers/SingleIndex/Interpolation.lean#L111) | Clamped piecewise-linear extension with Lipschitz constant 1 and exact scale 2(N + K). |
+| [Corollary 27 · p. 36](https://arxiv.org/pdf/2405.09312#page=36) | direct | [corollary27](Papers/SingleIndex/CodedMetric.lean#L145) | Entropy of the actual interpolated code family for any increasing grid with the stated cutoff and size. Includes the ceiling estimates for N and K. |
+| [Lemma 28 · p. 37](https://arxiv.org/pdf/2405.09312#page=37) | direct | [lemma28](Papers/SingleIndex/LinkEntropy.lean#L138) · [integral_bound](Papers/SingleIndex/LinkEntropy.lean#L161) | Internal covers of the full normalized Lipschitz class. Log covering number at most 10/ε and integral at most 2√10. |

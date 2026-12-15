@@ -1,42 +1,5 @@
-✔ [2541/2583] Built Papers.Core
-✔ [2545/2583] Built Papers.Graph.Audit
-✔ [2546/2583] Built Papers.Graph.Events
-✔ [2547/2583] Built Papers.Restricted
-✔ [2548/2583] Built Papers.Graph.Growth.Forest
-✔ [2549/2583] Built Papers.ModelCS.Deterministic
-✔ [2550/2583] Built Papers.Ball
-✔ [2551/2583] Built Papers.Graph.Boost
-✔ [2552/2583] Built Papers.Sampling
-✔ [2553/2583] Built Papers.Graph.Search
-✔ [2554/2583] Built Papers.Graph.Heap
-✔ [2555/2583] Built Papers.Graph.Growth.Expand
-✔ [2556/2583] Built Papers.Graph.Growth.Charge
-✔ [2557/2583] Built Papers.Graph.Growth.Gaussian
-✔ [2558/2583] Built Papers.Graph.Growth.Net
-✔ [2559/2583] Built Papers.ApproxModels.Main
-✔ [2560/2583] Built Papers.Learner
-✔ [2561/2583] Built Papers.Graph.Dual
-✔ [2562/2583] Built Papers.Graph.Runtime
-✔ [2563/2583] Built Papers.Graph.Growth.Prune
-✔ [2564/2583] Built Papers.Graph.Growth.Algorithm
-✔ [2565/2583] Built Papers.Graph.Recovery
-✔ [2566/2583] Built Papers.Graph.Growth.Progress
-✔ [2567/2583] Built Papers.Graph.Forest
-✔ [2568/2583] Built Papers.Graph.Tour
-✔ [2569/2583] Built Papers.Graph.Cuts
-✔ [2570/2583] Built Papers.Graph.Decoder
-✔ [2571/2583] Built Papers.Graph.Coding
-✔ [2572/2583] Built Papers.Graph.Certified
-✔ [2573/2583] Built Papers.Graph.Sampling
-✔ [2574/2583] Built Papers.Graph.Growth.Recovery
-✔ [2575/2583] Built Papers.Graph.Growth.Uniform
-✔ [2576/2583] Built Papers.Graph.Growth.IID
-✔ [2577/2583] Built Papers.Embedding
-✔ [2578/2583] Built Papers.Leverage
-✔ [2579/2583] Built Papers.Neuron.Estimation
-✔ [2580/2583] Built Papers.Neuron.Main
-✔ [2581/2583] Built Papers.SingleIndex.Main
-✔ [2582/2583] Built Papers
+✔ [2657/2659] Built Papers.SingleIndex.Spike
+✔ [2658/2659] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Sampling 18
@@ -76,6 +39,43 @@ AUDIT Papers.Leverage 9
 AUDIT Papers.Neuron.Estimation 10
 AUDIT Papers.Neuron.Main 16
 AUDIT Papers.SingleIndex.Main 7
+AUDIT Papers.SingleIndex.Entropy 38
+AUDIT Papers.SingleIndex.Products 15
+AUDIT Papers.SingleIndex.Chaining 19
+AUDIT Papers.SingleIndex.Dudley 9
+AUDIT Papers.SingleIndex.Bernoulli 23
+AUDIT Papers.SingleIndex.Finite 4
+AUDIT Papers.SingleIndex.Moments 3
+AUDIT Papers.SingleIndex.Offset 16
+AUDIT Papers.SingleIndex.Volumetric 4
+AUDIT Papers.SingleIndex.LinkEntropy 54
+AUDIT Papers.SingleIndex.ProcessMetric 24
+AUDIT Papers.SingleIndex.Decomposition 59
+AUDIT Papers.SingleIndex.Symmetry 28
+AUDIT Papers.SingleIndex.NetChaining 4
+AUDIT Papers.SingleIndex.Joint 8
+AUDIT Papers.SingleIndex.LogLinks 18
+AUDIT Papers.SingleIndex.Restrictions 15
+AUDIT Papers.SingleIndex.LinkCover 8
+AUDIT Papers.SingleIndex.ClassBound 9
+AUDIT Papers.SingleIndex.GaussianShift 16
+AUDIT Papers.SingleIndex.Sudakov 9
+AUDIT Papers.SingleIndex.GaussianMax 10
+AUDIT Papers.SingleIndex.PolarCover 12
+AUDIT Papers.SingleIndex.PolarIntegral 5
+AUDIT Papers.SingleIndex.Conditional 8
+AUDIT Papers.SingleIndex.Interpolation 57
+AUDIT Papers.SingleIndex.Grid 36
+AUDIT Papers.SingleIndex.CodedMetric 15
+AUDIT Papers.SingleIndex.SignCube 20
+AUDIT Papers.SingleIndex.SampledRows 59
+AUDIT Papers.SingleIndex.Embedding 17
+AUDIT Papers.SingleIndex.Averages 14
+AUDIT Papers.SingleIndex.JointEmbedding 25
+AUDIT Papers.SingleIndex.Regression 17
+AUDIT Papers.SingleIndex.LeverageLaw 33
+AUDIT Papers.SingleIndex.Guarantees 4
+AUDIT Papers.SingleIndex.Spike 18
 AUDIT Papers 0
-Checked 1208 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 39 Lean modules compiled and audited.
+Checked 1941 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 76 Lean modules compiled and audited.
