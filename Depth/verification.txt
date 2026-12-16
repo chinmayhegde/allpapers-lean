@@ -1,11 +1,19 @@
-✔ [2533/2537] Built Papers.Noise
-✔ [2534/2537] Built Papers.Core
-✔ [2535/2537] Built Papers.Depth.Main
-✔ [2536/2537] Built Papers
+✔ [2539/2544] Built Papers.Depth.Bounds
+✔ [2540/2544] Built Papers.Depth.Hitting
+✔ [2541/2544] Built Papers.Depth.BandRate
+✔ [2542/2544] Built Papers.Depth.Overall
+✔ [2543/2544] Built Papers
 Build completed successfully.
 AUDIT Papers.Noise 4
 AUDIT Papers.Core 8
 AUDIT Papers.Depth.Main 7
+AUDIT Papers.Depth.Scalar 8
+AUDIT Papers.Depth.Convergence 7
+AUDIT Papers.Depth.Bounds 11
+AUDIT Papers.Depth.NoiseBand 6
+AUDIT Papers.Depth.Hitting 8
+AUDIT Papers.Depth.BandRate 6
+AUDIT Papers.Depth.Overall 1
 AUDIT Papers 0
-Checked 19 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 4 Lean modules compiled and audited.
+Checked 66 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 11 Lean modules compiled and audited.

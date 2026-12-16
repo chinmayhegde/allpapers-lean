@@ -35,7 +35,15 @@ $$
 Ck^2 n^{2-ε} ≤ C(kn)^{2-ε/2}.
 $$
 
-The printed intermediate expression $O(kn^{2-ε/2})$ drops a factor. The lemma `missing_factor` gives arbitrarily large violations of that comparison at $ε=1$, with $n$ a square and $k=n-1$. Charging against the combined input size $kn$ restores the desired exponent saving. The bound assumes each batch budget includes preparing the inputs and reading its answer.
+The arXiv v1 intermediate expression $O(kn^{2-ε/2})$ drops a factor. The lemma `missing_factor` gives arbitrarily large violations of that comparison at $ε=1$, with $n$ a square and $k=n-1$. The [published Appendix F](https://proceedings.mlr.press/v201/duman-keles23a/duman-keles23a.pdf#page=21) already uses the corrected parentheses. Charging against the combined input size $kn$ restores the desired exponent saving. The bound assumes each batch budget includes preparing the inputs and reading its answer.
+
+## Sliding windows, arXiv Theorem 3 and published Theorem 6
+
+[Appendix B](https://arxiv.org/pdf/2209.04881#page=12) and the [ALT version](https://proceedings.mlr.press/v201/duman-keles23a/duman-keles23a.pdf#page=17) inspect the first $n$ even centers of an alternating sequence. At $w=4m$ the radius is $2m$. Center $2i+2$ sees odd positions $2j+1$ only for $i+1-m≤j≤i+m$. Even allowing arbitrary labels and an unlimited sequence, there are at most $2mn$ slots for $k^2=4mn$ required pairs. [Window.missed](Window.lean) proves noncoverage for every positive compatible size. This invalidates that proof step. It does not disprove the time lower bound.
+
+The replacement splits both sides into $q$ groups of $m$ vectors. For each ordered pair of groups place its $m$ alternating A/B pairs consecutively. All pairs within that block are visible. With A values zero and B values one, query A and scale B by $C$. The sum in `output` removes the zero terms, retaining every visible B including neighbors in other blocks. [Window.sliding](Window.lean) proves threshold detection even with simultaneous additive $b≥0$ and relative $0≤μ<1$ errors. One visible witness suffices. Without one, every retained term is at most $e^{C(t-1)}$. The decoder uses the conservative total B count $q^2m$, avoiding a boundary correction.
+
+For sequence length $L=2q^2m$, $Lw=8(qm)^2$. [Window.rectangular](Window.lean) bounds $Lw^{1-ε}$ by $8(qm)^{2-ε/2}$ for $1≤q≤m$. Here $\log(qm)$ and $\log w$ are comparable. The main statement and Appendix B differ in both exponent and dimension condition. This verifies a finite reduction and budget inequality. The SETH transfer, bit costs, padding and unrestricted window regimes remain partial. The dense softmax theorem does not depend on this schedule.
 
 ## Repeated theorem number
 
@@ -43,7 +51,7 @@ The printed intermediate expression $O(kn^{2-ε/2})$ drops a factor. The lemma `
 
 ## Scope and limitations
 
-The lower-bound arguments still require a computational model, bit costs, the transfer from SETH, parameter and padding arguments, and the masked-window schedule. The arithmetic upper bounds do not estimate finite-precision error.
+The lower-bound arguments still require a computational model, bit costs, the transfer from SETH, parameter and padding arguments, and the general window regime. The arithmetic upper bounds do not estimate finite-precision error.
 
 Build from the repository root with `lake build Papers.Attention.Main`.
 

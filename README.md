@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-60 direct · 118 partial · 34 corrected · 3 refuted · 54 open
+69 direct · 116 partial · 36 corrected · 3 refuted · 45 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [Depth update](Depth/Papers/Depth/README.md) proves scalar stopping times and corrects two recurrence errors. The [Attention review](Attention/Papers/Attention/README.md) checks the sliding-window coverage failure and a replacement reduction.
 
 The [ApproxModels update](ApproxModels/Papers/ApproxModels/README.md) checks AM-IHT, head boosting and the constrained earth mover tail search. The [GAN review](GAN/Papers/GAN/README.md) explains why zero slack alone cannot repair Theorem 2.2.
 
@@ -47,9 +49,9 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [Algorithmic Guarantees for Inverse Imaging with Untrained Network Priors](Untrained/README.md) | 48 | 1,304 | Pass | `05bd1cf74be61862` |
 | [A Kaczmarz Algorithm for Solving Tree Based Distributed Systems of Equations](Kaczmarz/README.md) | 17 | 395 | Pass | `7ca51e5a9d2333f9` |
 | [Provably Convergent Algorithms for Solving Inverse Problems Using Generative Models](Generative/README.md) | 44 | 1,272 | Pass | `dbbec38778aef024` |
-| [Implicit Sparse Regularization: The Impact of Depth and Early Stopping](Depth/README.md) | 4 | 19 | Pass | `01723f6ccac1af01` |
+| [Implicit Sparse Regularization: The Impact of Depth and Early Stopping](Depth/README.md) | 11 | 66 | Pass | `6de5b003c4a98e1f` |
 | [Active Learning for Single Neuron Models with Lipschitz Non-Linearities](Neuron/README.md) | 38 | 1,201 | Pass | `13881ece5f45c4fe` |
-| [On The Computational Complexity of Self-Attention](Attention/README.md) | 5 | 125 | Pass | `da30729f20c747cc` |
+| [On The Computational Complexity of Self-Attention](Attention/README.md) | 6 | 144 | Pass | `bf990e89fd3c0d7d` |
 | [On The Fine-Grained Hardness of Inverting Generative Models](Inversion/README.md) | 3 | 49 | Pass | `75d76b9ce3699b9c` |
 | [Agnostic Active Learning of Single Index Models with Linear Sample Complexity](SingleIndex/README.md) | 76 | 1,941 | Pass | `4ef8d7a0061094a2` |
 | [Query Efficient Structured Matrix Learning](MatrixQueries/README.md) | 48 | 1,284 | Pass | `bd171ad384a5a0a7` |

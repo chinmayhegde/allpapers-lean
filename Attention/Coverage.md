@@ -11,7 +11,7 @@
 | [Lemma 3 · p. 5](https://arxiv.org/pdf/2209.04881#page=5) | partial | [bhc](Papers/Attention/Main.lean#L254) | Orthogonality to Hamming close pair |
 | [Theorem 1 · p. 5](https://arxiv.org/pdf/2209.04881#page=5) | partial | [decode](Papers/Attention/Main.lean#L24) | Decoder, no machine lower bound |
 | [Theorem 2 · p. 6](https://arxiv.org/pdf/2209.04881#page=6) | partial | [soft_reduction](Papers/Attention/Main.lean#L177) | Decoder, no machine lower bound |
-| [Theorem 3 · p. 7](https://arxiv.org/pdf/2209.04881#page=7) | partial | [window](Papers/Attention/Main.lean#L302) | Masked threshold decoder, no window scheduling lower bound |
+| [Theorem 3 · p. 7](https://arxiv.org/pdf/2209.04881#page=7) | partial | [missed](Papers/Attention/Window.lean#L9), [covers](Papers/Attention/Window.lean#L40), [sliding](Papers/Attention/Window.lean#L59), [rectangular](Papers/Attention/Window.lean#L99) | Appendix B misses pairs. Replacement covers all block pairs with mixed errors. Budget for q ≤ m, no machine lower bound |
 | [Theorem 4 · p. 8](https://arxiv.org/pdf/2209.04881#page=8) | partial | [rbf](Papers/Attention/Main.lean#L281) | Relative-error decoder for bounded integer squared distances |
 | [Lemma 4 · p. 8](https://arxiv.org/pdf/2209.04881#page=8) | direct | [lemma4](Papers/Attention/Main.lean#L373) | All value columns, ordered tensors and a real arithmetic gate count for fixed degree |
 | [Lemma 5 · p. 8](https://arxiv.org/pdf/2209.04881#page=8) | direct | [lemma5](Papers/Attention/Main.lean#L381) | Row sums with one constant channel, including preprocessing and gate count |

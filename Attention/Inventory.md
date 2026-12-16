@@ -67,3 +67,17 @@ Each module below belongs to this build, including shared results.
 - [`sq_triangle`](Papers/Core.lean#L39)
 - [`RIP.cross`](Papers/Core.lean#L49)
 - [`RIP.noise`](Papers/Core.lean#L64)
+
+## [Papers.Attention.Window](Papers/Attention/Window.lean)
+
+- [`missed`](Papers/Attention/Window.lean#L9)
+- [`Slot`](Papers/Attention/Window.lean#L28)
+- [`slot`](Papers/Attention/Window.lean#L29)
+- [`left`](Papers/Attention/Window.lean#L32)
+- [`right`](Papers/Attention/Window.lean#L34)
+- [`visible`](Papers/Attention/Window.lean#L37)
+- [`covers`](Papers/Attention/Window.lean#L40)
+- [`length_identity`](Papers/Attention/Window.lean#L49)
+- [`output`](Papers/Attention/Window.lean#L55)
+- [`sliding`](Papers/Attention/Window.lean#L59)
+- [`rectangular`](Papers/Attention/Window.lean#L99)

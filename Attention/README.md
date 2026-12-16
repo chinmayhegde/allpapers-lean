@@ -1,6 +1,6 @@
 # On The Computational Complexity of Self-Attention
 
-[Original paper](https://arxiv.org/pdf/2209.04881) · [Proof notes](Papers/Attention/README.md) · [Main module](Papers/Attention/Main.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
+[Original paper](https://arxiv.org/pdf/2209.04881) · [Proof notes](Papers/Attention/README.md) · [Main module](Papers/Attention/Main.lean) · [Sliding windows](Papers/Attention/Window.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
 
 4 direct · 10 partial · 0 corrected · 0 refuted · 0 open
 

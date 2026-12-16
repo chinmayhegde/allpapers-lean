@@ -58,4 +58,14 @@ Base `5d8bdcaac951770a874c2dcc70a6d428cceb8c85`. Open 61 → 54, partial 123 →
 - [GAN Theorem 2.2](GAN/Papers/GAN/README.md) remains refuted. In addition to the positive-slack obstruction, zero slack and the printed operator ordering force p+q ≥ 1 on any range with two distinct outputs. Use the separate upper and lower secant conditions for a useful replacement.
 - Lean 4.19.0 passed for [ApproxModels](ApproxModels/verification.txt) with 42 modules and 1,327 declarations and [GAN](GAN/verification.txt) with 43 modules and 1,211 declarations. Only the three allowed axioms appeared. Root index and whitespace checks passed.
 
-Next rotate to Depth. For ApproxModels revisit RIP-1 median normalization, the CEMD head algorithm and flow implementation. For Subspaces connect cyclic windows to rectangle reconstruction.
+For ApproxModels revisit RIP-1 median normalization, the CEMD head algorithm and flow implementation. For Subspaces connect cyclic windows to rectangle reconstruction.
+
+## 2026-12-16 · Depth and Attention
+
+Base `14236ee0fe8d8e012ea79f1ad7b140a5b1e77efe`. Open 54 → 45, partial 118 → 116, direct 60 → 69, corrected 34 → 36, refuted 3 unchanged.
+
+- [Depth](Depth/Coverage.md) closes Lemmas 1–2, 5–9, 11 and 13. [Checked corrections](Depth/Papers/Depth/README.md) restore the first factor in Lemma 4 for the single-branch recurrence and swap the comparison targets in Lemma 10. Lemma 12(1) still needs the shorter printed time. Vector contraction and signed trajectories remain open.
+- [Attention](Attention/Papers/Attention/README.md) proves the schedule in Appendix B misses pairs and verifies a replacement with both error types. Theorem 3 (ALT Theorem 6) stays partial pending the computational transfer and general parameter regime.
+- Lean 4.19.0 passed [Depth](Depth/verification.txt) with 11 modules and 66 declarations and [Attention](Attention/verification.txt) with 6 modules and 144 declarations. Only the three permitted axioms appeared. The root index and whitespace checks passed.
+
+All eight initially open projects have had a turn. Next revisit MatrixQueries adaptive sampling or the ApproxModels CEMD head algorithm. For Depth use the band estimate to derive Lemma 14 with a time controlled by the smallest target.
