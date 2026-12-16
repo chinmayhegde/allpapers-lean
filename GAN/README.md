@@ -1,6 +1,6 @@
 # Solving Linear Inverse Problems Using GAN Priors: An Algorithm with Provable Guarantees
 
-[Original paper](https://chinmayhegde.github.io/assets/papers/ganICASSP18.pdf) · [Proof notes](Papers/GAN/README.md) · [Main module](Papers/GAN/Main.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
+[Original paper](https://chinmayhegde.github.io/assets/papers/ganICASSP18.pdf) · [Proof notes](Papers/GAN/README.md) · [Main module](Papers/GAN/Main.lean) · [Gaussian obstruction](Papers/GAN/Boundary.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
 
 0 direct · 0 partial · 0 corrected · 1 refuted · 0 open
 

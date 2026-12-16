@@ -50,4 +50,12 @@ Base `764964c2cbe436fa79f6aaa8a428a633ba8a9478`. Open 70 → 61, partial 125 →
 - [Checked corrections](Subspaces/Papers/Subspaces/README.md) cover the sign and domain failures in Theorem 9, Lemmas 12–13 and Claim 14, the two-line obstruction in Theorem 16, the penalty endpoint in Theorem 23 and the linear tour in Lemma 24. Theorems 6, 7 and 18 retain algorithmic gaps including the fast SVD and histogram oracles.
 - [Lean 4.19.0 audit](Subspaces/verification.txt) passed for 42 modules and 1,346 declarations using only the three allowed axioms. The root index and whitespace checks passed.
 
-Next rotate through ApproxModels and Depth. On returning to Subspaces, connect cyclic windows to the rectangle reconstruction in Lemma 25 and the head search in Theorem 26.
+## 2026-12-16 · ApproxModels and GAN
+
+Base `5d8bdcaac951770a874c2dcc70a6d428cceb8c85`. Open 61 → 54, partial 123 → 118, direct 51 → 60, corrected 31 → 34, refuted 3 unchanged.
+
+- [ApproxModels](ApproxModels/Coverage.md) now checks Lemmas 9–10, Theorem 11, Corollaries 12 and 19, Lemmas 31 and 33, Theorem 34 and Corollary 35 directly. Fact 4 has a domain repair. Theorem 13 can give a negative noise coefficient. Lemma 32 needs an unrestricted optimum and allows ties with crossings. Theorems 18 and 36 have oracle counts, with implementation costs remaining.
+- [GAN Theorem 2.2](GAN/Papers/GAN/README.md) remains refuted. In addition to the positive-slack obstruction, zero slack and the printed operator ordering force p+q ≥ 1 on any range with two distinct outputs. Use the separate upper and lower secant conditions for a useful replacement.
+- Lean 4.19.0 passed for [ApproxModels](ApproxModels/verification.txt) with 42 modules and 1,327 declarations and [GAN](GAN/verification.txt) with 43 modules and 1,211 declarations. Only the three allowed axioms appeared. Root index and whitespace checks passed.
+
+Next rotate to Depth. For ApproxModels revisit RIP-1 median normalization, the CEMD head algorithm and flow implementation. For Subspaces connect cyclic windows to rectangle reconstruction.

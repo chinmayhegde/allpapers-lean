@@ -1,2 +1,11 @@
 import Papers.ApproxModels.Main
 import Papers.Embedding
+import Papers.ApproxModels.Supports
+import Papers.ApproxModels.IHT
+import Papers.ApproxModels.Boost
+import Papers.ApproxModels.Threshold
+import Papers.ApproxModels.CoSaMP
+import Papers.ApproxModels.Transport
+import Papers.ApproxModels.Prices
+import Papers.ApproxModels.Tail
+import Papers.ApproxModels.Certificates

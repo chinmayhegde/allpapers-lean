@@ -1,8 +1,8 @@
 # Approximation Algorithms for Model-Based Compressive Sensing
 
-[Original paper](https://arxiv.org/pdf/1406.1579) · [Proof notes](Papers/ApproxModels/README.md) · [Main module](Papers/ApproxModels/Main.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
+[Original paper](https://arxiv.org/pdf/1406.1579) · [Proof notes](Papers/ApproxModels/README.md) · [AM-IHT](Papers/ApproxModels/IHT.lean) · [EMD search](Papers/ApproxModels/Tail.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
 
-0 direct · 8 partial · 0 corrected · 0 refuted · 17 open
+9 direct · 3 partial · 3 corrected · 0 refuted · 10 open
 
 This folder is an independent Lean 4.19.0 project. It includes its shared proofs, the Mathlib revision lock and a kernel dependency audit. The counts classify surveyed source labels. A successful build verifies only the declarations in this project. See the proof notes for corrected claims and limitations.
 

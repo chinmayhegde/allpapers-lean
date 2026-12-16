@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-51 direct · 123 partial · 31 corrected · 3 refuted · 61 open
+60 direct · 118 partial · 34 corrected · 3 refuted · 54 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [ApproxModels update](ApproxModels/Papers/ApproxModels/README.md) checks AM-IHT, head boosting and the constrained earth mover tail search. The [GAN review](GAN/Papers/GAN/README.md) explains why zero slack alone cannot repair Theorem 2.2.
 
 The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive head boosting and AS-IHT error bounds, checks counterexamples to the printed guarantees and repairs the histogram tail search.
 
@@ -34,13 +36,13 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [Signal Recovery on Incoherent Manifolds](Incoherent/README.md) | 10 | 173 | Pass | `d2d6dfbdc33cbb07` |
 | [Nearly Linear-Time Model-Based Compressive Sensing](Tree/README.md) | 14 | 403 | Pass | `af945d34918baf25` |
 | [NuMax: A Convex Approach for Learning Near-Isometric Linear Embeddings](NuMax/README.md) | 40 | 1,208 | Pass | `1f67b0b0583c366a` |
-| [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 33 | 1,142 | Pass | `3bc6d69abb7e8895` |
+| [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 42 | 1,327 | Pass | `1b757987577c14dc` |
 | [A Nearly-Linear Time Framework for Graph-Structured Sparsity](Graph/README.md) | 52 | 1,949 | Pass | `9fc0c21e62a8017d` |
 | [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 42 | 1,346 | Pass | `9534be9bb5534a39` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
 | [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 48 | 1,340 | Pass | `ba2329c6ef5a8243` |
 | [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 12 | 107 | Pass | `de3d4f6c755d5cc2` |
-| [Solving Linear Inverse Problems Using GAN Priors: An Algorithm with Provable Guarantees](GAN/README.md) | 42 | 1,206 | Pass | `cf0b53ab3b2e75df` |
+| [Solving Linear Inverse Problems Using GAN Priors: An Algorithm with Provable Guarantees](GAN/README.md) | 43 | 1,211 | Pass | `5307a79472d2af6f` |
 | [Phase Retrieval for Signals in Unions of Subspaces](UnionPhase/README.md) | 39 | 1,218 | Pass | `5c38c5875f35b2be` |
 | [Algorithmic Guarantees for Inverse Imaging with Untrained Network Priors](Untrained/README.md) | 48 | 1,304 | Pass | `05bd1cf74be61862` |
 | [A Kaczmarz Algorithm for Solving Tree Based Distributed Systems of Equations](Kaczmarz/README.md) | 17 | 395 | Pass | `7ca51e5a9d2333f9` |

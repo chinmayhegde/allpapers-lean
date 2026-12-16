@@ -418,3 +418,9 @@ Each module below belongs to this build, including shared results.
 - [`pseudo`](Papers/Restricted.lean#L53)
 - [`leakage`](Papers/Restricted.lean#L68)
 - [`merger`](Papers/Restricted.lean#L84)
+
+## [Papers.GAN.Boundary](Papers/GAN/Boundary.lean)
+
+- [`shell_null`](Papers/GAN/Boundary.lean#L8)
+- [`one_secant`](Papers/GAN/Boundary.lean#L42)
+- [`zero_slack_obstruction`](Papers/GAN/Boundary.lean#L65)
