@@ -86,3 +86,12 @@ Base `689e34cdcd4a02dcfd37dad343f6d2232769d0e2`. Open 39 → 36, partial 117 →
 - [Theorem 3 and Claim 4](MatrixQueries/Coverage.md) now match directly. Proved adaptive sampling and selection with a shared left sketch, a right-query decision tree, explicit optimized widths and two-column Gaussian median initialization. Claim 3 remains partial at squared constants 6 instead of 2.
 - [Theorem 1](MatrixQueries/Papers/MatrixQueries/README.md) has a checked correction. Algorithm 4 can return zero outside the family. Its proof also misses the terminal point and drops ε²/576. The revised search checks the final index and uses threshold 3+ε/5. The combined bound gives (3+ε)OPT with total failure at most δ.
 - [Lean 4.19.0](MatrixQueries/verification.txt) passed for 62 modules and 1,510 declarations with only the three permitted axioms. Root index and whitespace checks passed. Next rotate to LowRank or Subspaces. For MatrixQueries check the dimension-dependent prefactor in Lemma 3 and adaptive Gaussian conditioning in Lemma 4.
+
+## 2026-12-16 · LowRank, Gaussian precision estimation
+
+Base `ae5739b15e9256f0de1636e7c820ea8b22d447ef`. Open 36 → 31, partial 117 → 118, direct 73 → 74, corrected 40 → 43, refuted 3 unchanged.
+
+- [Lemma 17](LowRank/Coverage.md) matches directly. Proved the score derivative, Kronecker action, spectral bounds and the two-sided loss remainder on a positive spectral interval.
+- [Lemma 16 and Theorems 10–11](LowRank/Papers/LowRank/README.md) have corrected versions. Proved the scaled Gaussian covariance and adaptive score estimates and exact PSD clipping convergence on one event. Checked scalar obstructions to scale-free concentration and global curvature, and corrected the eigenvalue addition step.
+- Theorems 12–13 moved to partial. Signed aligned selection now has uniform curvature and minimum eigenvalue bounds. General approximate vectors, BKSVD and sensing RIP remain unresolved. Next rotate to Subspaces or Depth.
+- [Lean 4.19.0 audit](LowRank/verification.txt) passed for 34 modules and 318 declarations with only the three permitted axioms. Root index and whitespace checks passed.

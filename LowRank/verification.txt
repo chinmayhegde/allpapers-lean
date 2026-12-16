@@ -1,12 +1,5 @@
-✔ [2127/2136] Built Papers.LowRank.Truncation
-✔ [2128/2136] Built Papers.LowRank.Weyl
-✔ [2129/2136] Built Papers.LowRank.Oversampling
-✔ [2130/2136] Built Papers.LowRank.Failure
-✔ [2131/2136] Built Papers.LowRank.Descent
-✔ [2132/2136] Built Papers.LowRank.Rates
-✔ [2133/2136] Built Papers.LowRank.Scores
-✔ [2134/2136] Built Papers.LowRank.Curvature
-✔ [2135/2136] Built Papers
+✔ [2654/2656] Built Papers.LowRank.Domain
+✔ [2655/2656] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Rate 2
@@ -19,6 +12,28 @@ AUDIT Papers.LowRank.Rates 6
 AUDIT Papers.LowRank.Weyl 27
 AUDIT Papers.LowRank.Scores 10
 AUDIT Papers.LowRank.Curvature 5
+AUDIT Papers.Ball 4
+AUDIT Papers.LowRank.Likelihood 9
+AUDIT Papers.LowRank.Hessian 12
+AUDIT Papers.LowRank.Segment 14
+AUDIT Papers.LowRank.MatrixScores 16
+AUDIT Papers.LowRank.Sandwich 14
+AUDIT Papers.LowRank.LocalStep 14
+AUDIT Papers.LowRank.Rotate 14
+AUDIT Papers.LowRank.Selection 7
+AUDIT Papers.LowRank.Iterates 12
+AUDIT Papers.LowRank.Clipping 13
+AUDIT Papers.LowRank.Moments 10
+AUDIT Papers.LowRank.Projections 10
+AUDIT Papers.LowRank.Whitened 11
+AUDIT Papers.LowRank.Net 1
+AUDIT Papers.LowRank.Covariance 4
+AUDIT Papers.LowRank.GaussianScore 7
+AUDIT Papers.LowRank.Precision 11
+AUDIT Papers.LowRank.ExactPath 10
+AUDIT Papers.LowRank.Scale 5
+AUDIT Papers.LowRank.Signed 11
+AUDIT Papers.LowRank.Domain 2
 AUDIT Papers 0
-Checked 107 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 12 Lean modules compiled and audited.
+Checked 318 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 34 Lean modules compiled and audited.

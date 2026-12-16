@@ -103,3 +103,180 @@ Each module below belongs to this build, including shared results.
 - [`small_space`](Papers/LowRank/Weyl.lean#L57)
 - [`weyl_one_side`](Papers/LowRank/Weyl.lean#L69)
 - [`weyl`](Papers/LowRank/Weyl.lean#L88)
+
+## [Papers.Ball](Papers/Ball.lean)
+
+- [`Pack`](Papers/Ball.lean#L10)
+- [`pack_size`](Papers/Ball.lean#L13)
+- [`net`](Papers/Ball.lean#L65)
+
+## [Papers.LowRank.Clipping](Papers/LowRank/Clipping.lean)
+
+- [`Clips`](Papers/LowRank/Clipping.lean#L14)
+- [`Clips.feasible`](Papers/LowRank/Clipping.lean#L21)
+- [`multiplier`](Papers/LowRank/Clipping.lean#L48)
+- [`Clips.tail`](Papers/LowRank/Clipping.lean#L50)
+- [`ClipPath`](Papers/LowRank/Clipping.lean#L68)
+- [`ClipPath.valid`](Papers/LowRank/Clipping.lean#L71)
+
+## [Papers.LowRank.Covariance](Papers/LowRank/Covariance.lean)
+
+- [`ball_tail`](Papers/LowRank/Covariance.lean#L11)
+- [`union_cost`](Papers/LowRank/Covariance.lean#L31)
+- [`white_covariance`](Papers/LowRank/Covariance.lean#L49)
+- [`covariance_tail`](Papers/LowRank/Covariance.lean#L85)
+
+## [Papers.LowRank.Domain](Papers/LowRank/Domain.lean)
+
+- [`no_global_precision_curvature`](Papers/LowRank/Domain.lean#L7)
+- [`diagonal_max_failure`](Papers/LowRank/Domain.lean#L18)
+
+## [Papers.LowRank.ExactPath](Papers/LowRank/ExactPath.lean)
+
+- [`stepLength`](Papers/LowRank/ExactPath.lean#L14)
+- [`stepFactor`](Papers/LowRank/ExactPath.lean#L15)
+- [`exact_precision`](Papers/LowRank/ExactPath.lean#L20)
+
+## [Papers.LowRank.GaussianScore](Papers/LowRank/GaussianScore.lean)
+
+- [`empirical`](Papers/LowRank/GaussianScore.lean#L12)
+- [`precision_tail`](Papers/LowRank/GaussianScore.lean#L15)
+- [`gaussian_score`](Papers/LowRank/GaussianScore.lean#L24)
+
+## [Papers.LowRank.Hessian](Papers/LowRank/Hessian.lean)
+
+- [`psd_scale`](Papers/LowRank/Hessian.lean#L14)
+- [`psd_tensor`](Papers/LowRank/Hessian.lean#L23)
+- [`tensor_mono`](Papers/LowRank/Hessian.lean#L34)
+- [`inverse_window`](Papers/LowRank/Hessian.lean#L42)
+- [`information`](Papers/LowRank/Hessian.lean#L65)
+- [`information_bounds`](Papers/LowRank/Hessian.lean#L67)
+- [`information_action`](Papers/LowRank/Hessian.lean#L79)
+
+## [Papers.LowRank.Iterates](Papers/LowRank/Iterates.lean)
+
+- [`radius`](Papers/LowRank/Iterates.lean#L11)
+- [`radius_bound`](Papers/LowRank/Iterates.lean#L13)
+- [`shift_window`](Papers/LowRank/Iterates.lean#L22)
+- [`ValidPath`](Papers/LowRank/Iterates.lean#L36)
+- [`Certified`](Papers/LowRank/Iterates.lean#L41)
+- [`certified_path`](Papers/LowRank/Iterates.lean#L48)
+
+## [Papers.LowRank.Likelihood](Papers/LowRank/Likelihood.lean)
+
+- [`det_at_one`](Papers/LowRank/Likelihood.lean#L13)
+- [`likelihood`](Papers/LowRank/Likelihood.lean#L45)
+- [`precisionScore`](Papers/LowRank/Likelihood.lean#L47)
+- [`likelihood_deriv`](Papers/LowRank/Likelihood.lean#L49)
+- [`precisionScore_deriv`](Papers/LowRank/Likelihood.lean#L65)
+
+## [Papers.LowRank.LocalStep](Papers/LowRank/LocalStep.lean)
+
+- [`flat_square`](Papers/LowRank/LocalStep.lean#L12)
+- [`trace_pair`](Papers/LowRank/LocalStep.lean#L23)
+- [`score_strong`](Papers/LowRank/LocalStep.lean#L35)
+- [`project_difference`](Papers/LowRank/LocalStep.lean#L49)
+- [`localScore`](Papers/LowRank/LocalStep.lean#L59)
+- [`TailStep`](Papers/LowRank/LocalStep.lean#L64)
+- [`precision_step`](Papers/LowRank/LocalStep.lean#L67)
+
+## [Papers.LowRank.MatrixScores](Papers/LowRank/MatrixScores.lean)
+
+- [`columns`](Papers/LowRank/MatrixScores.lean#L12)
+- [`dim`](Papers/LowRank/MatrixScores.lean#L17)
+- [`column_action`](Papers/LowRank/MatrixScores.lean#L19)
+- [`column_bound`](Papers/LowRank/MatrixScores.lean#L29)
+- [`rank_frobenius`](Papers/LowRank/MatrixScores.lean#L35)
+- [`spectral_frobenius`](Papers/LowRank/MatrixScores.lean#L47)
+- [`matrix_score`](Papers/LowRank/MatrixScores.lean#L57)
+
+## [Papers.LowRank.Moments](Papers/LowRank/Moments.lean)
+
+- [`factor`](Papers/LowRank/Moments.lean#L9)
+- [`moment`](Papers/LowRank/Moments.lean#L10)
+- [`mgf`](Papers/LowRank/Moments.lean#L12)
+- [`standard`](Papers/LowRank/Moments.lean#L26)
+- [`test`](Papers/LowRank/Moments.lean#L27)
+- [`product`](Papers/LowRank/Moments.lean#L29)
+- [`moment_le_rate`](Papers/LowRank/Moments.lean#L41)
+- [`chernoff_rate`](Papers/LowRank/Moments.lean#L59)
+
+## [Papers.LowRank.Net](Papers/LowRank/Net.lean)
+
+- [`quadratic_net`](Papers/LowRank/Net.lean#L9)
+
+## [Papers.LowRank.Precision](Papers/LowRank/Precision.lean)
+
+- [`scoreLevel`](Papers/LowRank/Precision.lean#L15)
+- [`gaussian_path`](Papers/LowRank/Precision.lean#L20)
+- [`eighth_power`](Papers/LowRank/Precision.lean#L41)
+
+## [Papers.LowRank.Projections](Papers/LowRank/Projections.lean)
+
+- [`Vec`](Papers/LowRank/Projections.lean#L7)
+- [`rowLaw`](Papers/LowRank/Projections.lean#L10)
+- [`row_probability`](Papers/LowRank/Projections.lean#L13)
+- [`dot`](Papers/LowRank/Projections.lean#L16)
+- [`char_row`](Papers/LowRank/Projections.lean#L18)
+- [`row_normal`](Papers/LowRank/Projections.lean#L49)
+- [`iid`](Papers/LowRank/Projections.lean#L53)
+- [`iid_probability`](Papers/LowRank/Projections.lean#L56)
+- [`projections`](Papers/LowRank/Projections.lean#L59)
+
+## [Papers.LowRank.Rotate](Papers/LowRank/Rotate.lean)
+
+- [`gram_trace`](Papers/LowRank/Rotate.lean#L12)
+- [`rotate`](Papers/LowRank/Rotate.lean#L20)
+- [`rotate_columns`](Papers/LowRank/Rotate.lean#L35)
+- [`rotate_norm`](Papers/LowRank/Rotate.lean#L44)
+- [`rotate_mem`](Papers/LowRank/Rotate.lean#L53)
+- [`rotate_project`](Papers/LowRank/Rotate.lean#L58)
+
+## [Papers.LowRank.Sandwich](Papers/LowRank/Sandwich.lean)
+
+- [`psd_criterion`](Papers/LowRank/Sandwich.lean#L11)
+- [`scalar_action`](Papers/LowRank/Sandwich.lean#L19)
+- [`norm_window`](Papers/LowRank/Sandwich.lean#L24)
+- [`eigen_lower`](Papers/LowRank/Sandwich.lean#L42)
+- [`inverse_norm`](Papers/LowRank/Sandwich.lean#L54)
+- [`left_frob`](Papers/LowRank/Sandwich.lean#L73)
+- [`adjoint_frob`](Papers/LowRank/Sandwich.lean#L83)
+- [`score_smooth`](Papers/LowRank/Sandwich.lean#L89)
+
+## [Papers.LowRank.Scale](Papers/LowRank/Scale.lean)
+
+- [`scalar_scale_failure`](Papers/LowRank/Scale.lean#L9)
+
+## [Papers.LowRank.Segment](Papers/LowRank/Segment.lean)
+
+- [`unit_remainder`](Papers/LowRank/Segment.lean#L10)
+- [`Window`](Papers/LowRank/Segment.lean#L36)
+- [`Window.positive`](Papers/LowRank/Segment.lean#L39)
+- [`Window.segment`](Papers/LowRank/Segment.lean#L49)
+- [`score_trace_deriv`](Papers/LowRank/Segment.lean#L58)
+- [`flat`](Papers/LowRank/Segment.lean#L64)
+- [`information_quadratic`](Papers/LowRank/Segment.lean#L66)
+- [`second_bounds`](Papers/LowRank/Segment.lean#L76)
+- [`shift_line`](Papers/LowRank/Segment.lean#L87)
+- [`likelihood_remainder`](Papers/LowRank/Segment.lean#L97)
+
+## [Papers.LowRank.Selection](Papers/LowRank/Selection.lean)
+
+- [`selection_tail`](Papers/LowRank/Selection.lean#L13)
+
+## [Papers.LowRank.Signed](Papers/LowRank/Signed.lean)
+
+- [`Selects`](Papers/LowRank/Signed.lean#L15)
+- [`Selects.feasible`](Papers/LowRank/Signed.lean#L22)
+- [`SignedPath`](Papers/LowRank/Signed.lean#L46)
+- [`SignedPath.valid`](Papers/LowRank/Signed.lean#L49)
+- [`signed_precision`](Papers/LowRank/Signed.lean#L75)
+
+## [Papers.LowRank.Whitened](Papers/LowRank/Whitened.lean)
+
+- [`variable_moment`](Papers/LowRank/Whitened.lean#L10)
+- [`sample`](Papers/LowRank/Whitened.lean#L20)
+- [`noise`](Papers/LowRank/Whitened.lean#L21)
+- [`noise_symm`](Papers/LowRank/Whitened.lean#L24)
+- [`noise_test`](Papers/LowRank/Whitened.lean#L27)
+- [`unit_tail`](Papers/LowRank/Whitened.lean#L43)

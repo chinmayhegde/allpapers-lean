@@ -4,7 +4,7 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-73 direct · 117 partial · 40 corrected · 3 refuted · 36 open
+74 direct · 118 partial · 43 corrected · 3 refuted · 31 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
 
@@ -16,7 +16,7 @@ The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive he
 
 The [MatrixQueries update](MatrixQueries/Papers/MatrixQueries/README.md) proves adaptive filtering and Gaussian initialization, corrects the binary search and verifies the resulting (3+ε) approximation guarantee.
 
-The [LowRank update](LowRank/Papers/LowRank/README.md) proves exact truncation and singular-value perturbation, checks two counterexamples and derives a corrected PSD descent rate.
+The [LowRank update](LowRank/Papers/LowRank/README.md) proves the log-determinant Hessian and Gaussian covariance bounds, corrects the PSD convergence argument and verifies a signed spectral variant of MAPLE.
 
 The [Tree update](Tree/Papers/Tree/README.md) covers the head and tail approximation guarantees, corrects the Pareto discontinuity rule and checks a counterexample to the printed scan.
 
@@ -43,7 +43,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 42 | 1,346 | Pass | `9534be9bb5534a39` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
 | [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 48 | 1,340 | Pass | `ba2329c6ef5a8243` |
-| [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 12 | 107 | Pass | `de3d4f6c755d5cc2` |
+| [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 34 | 318 | Pass | `9c86e11d0317142f` |
 | [Solving Linear Inverse Problems Using GAN Priors: An Algorithm with Provable Guarantees](GAN/README.md) | 43 | 1,211 | Pass | `5307a79472d2af6f` |
 | [Phase Retrieval for Signals in Unions of Subspaces](UnionPhase/README.md) | 39 | 1,218 | Pass | `5c38c5875f35b2be` |
 | [Algorithmic Guarantees for Inverse Imaging with Untrained Network Priors](Untrained/README.md) | 48 | 1,304 | Pass | `05bd1cf74be61862` |
