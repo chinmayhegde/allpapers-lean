@@ -1,9 +1,19 @@
-✔ [2011/2014] Built Papers.Core
-✔ [2012/2014] Built Papers.Tree.Main
-✔ [2013/2014] Built Papers
+✔ [2071/2073] Built Papers.Tree.Endpoint
+✔ [2072/2073] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Tree.Main 79
+AUDIT Papers.Tree.Partition 41
+AUDIT Papers.Tree.Padding 13
+AUDIT Papers.Tree.Greedy 36
+AUDIT Papers.Tree.Guarantees 22
+AUDIT Papers.Tree.Support 58
+AUDIT Papers.Tree.Corners 26
+AUDIT Papers.Tree.Tail 19
+AUDIT Papers.Tree.Sweep 36
+AUDIT Papers.Tree.Rows 38
+AUDIT Papers.Tree.Reconstruct 14
+AUDIT Papers.Tree.Endpoint 13
 AUDIT Papers 0
-Checked 87 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 3 Lean modules compiled and audited.
+Checked 403 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 14 Lean modules compiled and audited.

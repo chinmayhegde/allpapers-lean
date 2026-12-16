@@ -18,4 +18,12 @@ Base `610c3fd4abacad55a78a1068b99e6b5c3ec8f3f6`. Open 88 → 86, partial 126 →
 - Theorems 3.2 and 4.2 now have corrected local formulations. One Gaussian event covers all subsequent iterations up to sign, with factor 0.85, radius 10⁻¹⁷, explicit sample size and exponential failure bound. Algorithm 5 uses L ≥ 4 for the printed residual, including L = 5, or L ≥ 1 with a warm residual. Both include the final refit.
 - [Lean 4.19.0 audit](StructuredPhase/verification.txt) passed for 48 modules, 1,340 declarations and only the three allowed axioms. Root index and whitespace checks passed.
 
-Next target is Tree, starting with Lemma 1, Theorem 1 and Corollary 1. Then rotate through LowRank, MatrixQueries, Subspaces, ApproxModels and Depth. Revisit partial-only papers as prerequisites allow.
+## 2026-12-16 · Tree
+
+Base `83ad86c78e952c8e613d6fa828bf6de65ae6e94d`. Open 86 → 78, partial 126 → 125, direct 35 → 42, corrected 19 → 21, refuted 3 unchanged.
+
+- [Lemmas 1, 2 and 4–8](Tree/Coverage.md) now match directly. Theorem 1 and Lemma 3 have corrected versions. The head proof captures half the optimal p-energy, caps oversized budgets and proves extension to exact width. A leaf separates clipped corners from forced jumps.
+- [Theorem 7](Tree/Papers/Tree/README.md) has the stated tail factor with a corrected scan. Algorithm 3 skips a necessary zero-price row on a three-node instance. The batched sweep proves row and interval correctness. Corollary 1 and Theorems 2, 4–7 remain partial pending implementation and cost proofs. Theorems 3 and 8 remain open.
+- [Lean 4.19.0 audit](Tree/verification.txt) passed for 14 modules and 403 declarations with only the three allowed axioms. Root index and whitespace checks passed.
+
+Next target is LowRank, especially Lemma 4 and Theorems 5 and 9. Then rotate through MatrixQueries, Subspaces, ApproxModels and Depth.

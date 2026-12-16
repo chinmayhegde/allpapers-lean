@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-35 direct · 126 partial · 19 corrected · 3 refuted · 86 open
+42 direct · 125 partial · 21 corrected · 3 refuted · 78 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [Tree update](Tree/Papers/Tree/README.md) covers the head and tail approximation guarantees, corrects the Pareto discontinuity rule and checks a counterexample to the printed scan.
 
 The [StructuredPhase update](StructuredPhase/Papers/StructuredPhase/README.md) proves Gaussian descent with explicit local conditions and reduces spectral initialization to moment bounds.
 
@@ -24,7 +26,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | --- | ---: | ---: | --- | --- |
 | [Model-Based Compressive Sensing](ModelCS/README.md) | 38 | 1,181 | Pass | `ad1a1b641fca9e98` |
 | [Signal Recovery on Incoherent Manifolds](Incoherent/README.md) | 10 | 173 | Pass | `d2d6dfbdc33cbb07` |
-| [Nearly Linear-Time Model-Based Compressive Sensing](Tree/README.md) | 3 | 87 | Pass | `d6c95d2d1bf9fec0` |
+| [Nearly Linear-Time Model-Based Compressive Sensing](Tree/README.md) | 14 | 403 | Pass | `af945d34918baf25` |
 | [NuMax: A Convex Approach for Learning Near-Isometric Linear Embeddings](NuMax/README.md) | 40 | 1,208 | Pass | `1f67b0b0583c366a` |
 | [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 33 | 1,142 | Pass | `3bc6d69abb7e8895` |
 | [A Nearly-Linear Time Framework for Graph-Structured Sparsity](Graph/README.md) | 52 | 1,949 | Pass | `9fc0c21e62a8017d` |

@@ -1,1 +1,12 @@
 import Papers.Tree.Main
+import Papers.Tree.Partition
+import Papers.Tree.Padding
+import Papers.Tree.Greedy
+import Papers.Tree.Guarantees
+import Papers.Tree.Support
+import Papers.Tree.Corners
+import Papers.Tree.Tail
+import Papers.Tree.Sweep
+import Papers.Tree.Rows
+import Papers.Tree.Reconstruct
+import Papers.Tree.Endpoint
