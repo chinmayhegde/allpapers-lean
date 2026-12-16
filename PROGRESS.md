@@ -95,3 +95,28 @@ Base `ae5739b15e9256f0de1636e7c820ea8b22d447ef`. Open 36 → 31, partial 117 →
 - [Lemma 16 and Theorems 10–11](LowRank/Papers/LowRank/README.md) have corrected versions. Proved the scaled Gaussian covariance and adaptive score estimates and exact PSD clipping convergence on one event. Checked scalar obstructions to scale-free concentration and global curvature, and corrected the eigenvalue addition step.
 - Theorems 12–13 moved to partial. Signed aligned selection now has uniform curvature and minimum eigenvalue bounds. General approximate vectors, BKSVD and sensing RIP remain unresolved. Next rotate to Subspaces or Depth.
 - [Lean 4.19.0 audit](LowRank/verification.txt) passed for 34 modules and 318 declarations with only the three permitted axioms. Root index and whitespace checks passed.
+
+## 2026-12-16 · Subspaces, grid projections and RIP
+
+Base `7321038538340a406f3a54d26721a8232c6f60e9`. Open 31 → 27, partial 118 → 120, corrected 43 → 45. Direct 74 and refuted 3 unchanged.
+
+- [Lemma 25 and Theorem 26](Subspaces/Papers/Subspaces/README.md) have corrected proofs. A 3 × 3 center spike needs five pieces. Revised pruning retains s/m of the energy on ≤ 2s+4 pieces. The revised search preserves the 1−τ energy factor, 4αk/τ+4 budget and costs at most ⌈log₂(2d/τ)⌉+3 oracle calls. Total runtime remains open.
+- [Theorems 8 and 28](Subspaces/Coverage.md) moved to partial. Strengthened Theorem 7. Proved simultaneous head and tail guarantees with a finite oracle, a quadratic refinement for overlapping rectangles and dense Gaussian RIP. Remaining targets include the cited 4k tiling refinement, fast oracle, fast embedding and Fact 11 spectral comparison.
+- [Lean 4.19.0 audit](Subspaces/verification.txt) passed for 56 modules and 1,713 declarations using only propext, Classical.choice and Quot.sound. Root index and whitespace checks passed.
+
+## 2026-12-16 · Series totals against 52ecd61
+
+The 12 commits changed proofs in ten projects. Of 269 source labels, 32 → 74 direct, 131 → 120 partial, 14 → 45 corrected, 3 → 3 refuted and 89 → 27 open. Of the 62 newly mapped results, 22 are direct, 17 corrected and 23 partial. Of the original partials, 20 became direct and 14 corrected. Corrected results prove revised claims.
+
+| Project | Open before → after | Partial before → after |
+| --- | --- | --- |
+| ApproxModels | 17 → 4 | 8 → 4 |
+| Depth | 19 → 10 | 4 → 2 |
+| Incoherent | 1 → 0 | 7 → 2 |
+| LowRank | 11 → 0 | 3 → 6 |
+| MatrixQueries | 14 → 9 | 3 → 1 |
+| StructuredPhase | 2 → 0 | 2 → 2 |
+| Subspaces | 15 → 2 | 7 → 7 |
+| Tree | 10 → 2 | 7 → 6 |
+
+Attention and GAN gained checks without label changes. The root index covers 21 projects, 743 modules and 20,404 declarations including generated helpers and repeated shared proofs. Each run rebuilt the projects it changed. Outstanding work includes the Depth and MatrixQueries arguments, geometric and probabilistic estimates, and algorithmic cost bounds. A successful audit checks the formal declarations, leaving source equivalence to the statement maps.

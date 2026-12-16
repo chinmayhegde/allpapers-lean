@@ -7,3 +7,17 @@ import Papers.Subspaces.Counterexamples
 import Papers.Subspaces.Histogram
 import Papers.Subspaces.LowRank
 import Papers.Subspaces.Windows
+import Papers.Subspaces.Density
+import Papers.Subspaces.Dictionary
+import Papers.Subspaces.Fringe
+import Papers.Subspaces.Grid
+import Papers.Subspaces.GridTail
+import Papers.Subspaces.Harvest
+import Papers.Subspaces.Head
+import Papers.Subspaces.Interior
+import Papers.Subspaces.Plans
+import Papers.Subspaces.PriceSearch
+import Papers.Subspaces.ProjectionPair
+import Papers.Subspaces.Refinement
+import Papers.Subspaces.SplitEnergy
+import Papers.Subspaces.QueryTree

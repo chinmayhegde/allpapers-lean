@@ -485,3 +485,142 @@ Each module below belongs to this build, including shared results.
 - [`starts`](Papers/Subspaces/Windows.lean#L34)
 - [`cyclic_window`](Papers/Subspaces/Windows.lean#L53)
 - [`star_failure`](Papers/Subspaces/Windows.lean#L90)
+
+## [Papers.Subspaces.Density](Papers/Subspaces/Density.lean)
+
+- [`quota`](Papers/Subspaces/Density.lean#L5)
+- [`rounded`](Papers/Subspaces/Density.lean#L7)
+- [`dense_side`](Papers/Subspaces/Density.lean#L17)
+- [`sparse_side`](Papers/Subspaces/Density.lean#L40)
+
+## [Papers.Subspaces.Dictionary](Papers/Subspaces/Dictionary.lean)
+
+- [`Code`](Papers/Subspaces/Dictionary.lean#L13)
+- [`rect`](Papers/Subspaces/Dictionary.lean#L15)
+- [`boxed`](Papers/Subspaces/Dictionary.lean#L19)
+- [`dictionary`](Papers/Subspaces/Dictionary.lean#L29)
+- [`glue`](Papers/Subspaces/Dictionary.lean#L32)
+- [`encode`](Papers/Subspaces/Dictionary.lean#L47)
+- [`padded`](Papers/Subspaces/Dictionary.lean#L59)
+- [`dictionary_dim`](Papers/Subspaces/Dictionary.lean#L68)
+- [`rectangle_rip`](Papers/Subspaces/Dictionary.lean#L73)
+
+## [Papers.Subspaces.Fringe](Papers/Subspaces/Fringe.lean)
+
+- [`fringe`](Papers/Subspaces/Fringe.lean#L16)
+- [`finish_small`](Papers/Subspaces/Fringe.lean#L36)
+- [`proportional`](Papers/Subspaces/Fringe.lean#L47)
+- [`subhistogram`](Papers/Subspaces/Fringe.lean#L69)
+
+## [Papers.Subspaces.Grid](Papers/Subspaces/Grid.lean)
+
+- [`Slice`](Papers/Subspaces/Grid.lean#L12)
+- [`test`](Papers/Subspaces/Grid.lean#L18)
+- [`yes`](Papers/Subspaces/Grid.lean#L25)
+- [`no`](Papers/Subspaces/Grid.lean#L26)
+- [`Box`](Papers/Subspaces/Grid.lean#L28)
+- [`whole`](Papers/Subspaces/Grid.lean#L32)
+- [`children`](Papers/Subspaces/Grid.lean#L37)
+- [`tile`](Papers/Subspaces/Grid.lean#L53)
+- [`block`](Papers/Subspaces/Grid.lean#L54)
+- [`Hist`](Papers/Subspaces/Grid.lean#L57)
+- [`Hist.bounds`](Papers/Subspaces/Grid.lean#L62)
+- [`Hist.ne`](Papers/Subspaces/Grid.lean#L70)
+- [`Hist.support`](Papers/Subspaces/Grid.lean#L73)
+- [`extend`](Papers/Subspaces/Grid.lean#L85)
+- [`surround`](Papers/Subspaces/Grid.lean#L96)
+
+## [Papers.Subspaces.GridTail](Papers/Subspaces/GridTail.lean)
+
+- [`familyAt`](Papers/Subspaces/GridTail.lean#L12)
+- [`allPlans`](Papers/Subspaces/GridTail.lean#L15)
+- [`cost`](Papers/Subspaces/GridTail.lean#L18)
+- [`min_cost`](Papers/Subspaces/GridTail.lean#L21)
+- [`realizes`](Papers/Subspaces/GridTail.lean#L27)
+- [`lift_price`](Papers/Subspaces/GridTail.lean#L34)
+- [`finite_gap`](Papers/Subspaces/GridTail.lean#L45)
+- [`grid_tail`](Papers/Subspaces/GridTail.lean#L61)
+
+## [Papers.Subspaces.Harvest](Papers/Subspaces/Harvest.lean)
+
+- [`Found`](Papers/Subspaces/Harvest.lean#L12)
+- [`harvest`](Papers/Subspaces/Harvest.lean#L19)
+- [`extract`](Papers/Subspaces/Harvest.lean#L46)
+- [`extract_ratio`](Papers/Subspaces/Harvest.lean#L61)
+
+## [Papers.Subspaces.Head](Papers/Subspaces/Head.lean)
+
+- [`better`](Papers/Subspaces/Head.lean#L12)
+- [`winner`](Papers/Subspaces/Head.lean#L14)
+- [`trim_exists`](Papers/Subspaces/Head.lean#L23)
+- [`GoodHead`](Papers/Subspaces/Head.lean#L28)
+- [`final_pair`](Papers/Subspaces/Head.lean#L34)
+- [`runHead`](Papers/Subspaces/Head.lean#L86)
+- [`head_search`](Papers/Subspaces/Head.lean#L99)
+
+## [Papers.Subspaces.Interior](Papers/Subspaces/Interior.lean)
+
+- [`Point`](Papers/Subspaces/Interior.lean#L8)
+- [`center`](Papers/Subspaces/Interior.lean#L9)
+- [`cross`](Papers/Subspaces/Interior.lean#L10)
+- [`lost`](Papers/Subspaces/Interior.lean#L11)
+- [`lost_bound`](Papers/Subspaces/Interior.lean#L13)
+- [`remain`](Papers/Subspaces/Interior.lean#L22)
+- [`tied`](Papers/Subspaces/Interior.lean#L36)
+- [`four_failure`](Papers/Subspaces/Interior.lean#L70)
+
+## [Papers.Subspaces.Plans](Papers/Subspaces/Plans.lean)
+
+- [`Plan`](Papers/Subspaces/Plans.lean#L13)
+- [`Plan.size`](Papers/Subspaces/Plans.lean#L18)
+- [`value`](Papers/Subspaces/Plans.lean#L21)
+- [`finite_plans`](Papers/Subspaces/Plans.lean#L23)
+- [`plain`](Papers/Subspaces/Plans.lean#L40)
+- [`PriceOracle`](Papers/Subspaces/Plans.lean#L46)
+- [`exact_oracle`](Papers/Subspaces/Plans.lean#L50)
+- [`pixel`](Papers/Subspaces/Plans.lean#L63)
+- [`proxy`](Papers/Subspaces/Plans.lean#L79)
+
+## [Papers.Subspaces.PriceSearch](Papers/Subspaces/PriceSearch.lean)
+
+- [`cheap`](Papers/Subspaces/PriceSearch.lean#L15)
+- [`quote_bound`](Papers/Subspaces/PriceSearch.lean#L17)
+- [`narrow`](Papers/Subspaces/PriceSearch.lean#L27)
+- [`narrow_spec`](Papers/Subspaces/PriceSearch.lean#L33)
+- [`rounds`](Papers/Subspaces/PriceSearch.lean#L50)
+- [`resolution`](Papers/Subspaces/PriceSearch.lean#L52)
+- [`right_ok`](Papers/Subspaces/PriceSearch.lean#L58)
+
+## [Papers.Subspaces.ProjectionPair](Papers/Subspaces/ProjectionPair.lean)
+
+- [`Refines`](Papers/Subspaces/ProjectionPair.lean#L14)
+- [`projections`](Papers/Subspaces/ProjectionPair.lean#L17)
+- [`hierarchical_pair`](Papers/Subspaces/ProjectionPair.lean#L42)
+- [`rectangleModel`](Papers/Subspaces/ProjectionPair.lean#L52)
+- [`rectangle_pair`](Papers/Subspaces/ProjectionPair.lean#L55)
+- [`model_rip`](Papers/Subspaces/ProjectionPair.lean#L69)
+
+## [Papers.Subspaces.Refinement](Papers/Subspaces/Refinement.lean)
+
+- [`Covers`](Papers/Subspaces/Refinement.lean#L15)
+- [`FixedOn`](Papers/Subspaces/Refinement.lean#L18)
+- [`strips`](Papers/Subspaces/Refinement.lean#L21)
+- [`tile_cover`](Papers/Subspaces/Refinement.lean#L78)
+
+## [Papers.Subspaces.SplitEnergy](Papers/Subspaces/SplitEnergy.lean)
+
+- [`mass`](Papers/Subspaces/SplitEnergy.lean#L13)
+- [`mass_mono`](Papers/Subspaces/SplitEnergy.lean#L15)
+- [`mass_max`](Papers/Subspaces/SplitEnergy.lean#L20)
+- [`orthogonal_children`](Papers/Subspaces/SplitEnergy.lean#L24)
+- [`split_mass`](Papers/Subspaces/SplitEnergy.lean#L33)
+
+## [Papers.Subspaces.QueryTree](Papers/Subspaces/QueryTree.lean)
+
+- [`Search`](Papers/Subspaces/QueryTree.lean#L10)
+- [`Search.eval`](Papers/Subspaces/QueryTree.lean#L14)
+- [`finishHead`](Papers/Subspaces/QueryTree.lean#L18)
+- [`bisect`](Papers/Subspaces/QueryTree.lean#L22)
+- [`eval_bisect`](Papers/Subspaces/QueryTree.lean#L30)
+- [`headTree`](Papers/Subspaces/QueryTree.lean#L43)
+- [`eval_headTree`](Papers/Subspaces/QueryTree.lean#L51)

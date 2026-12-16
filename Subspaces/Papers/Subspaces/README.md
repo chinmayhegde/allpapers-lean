@@ -42,4 +42,42 @@ The repaired endpoint is (‖b‖²+D)/((ν−1)k). Equation (25) rules out exce
 
 [Windows](Windows.lean) checks a counterexample to Algorithm 5, line 16. In a four-leaf star, give weight one to the center and last leaf and zero elsewhere. The tour starts at the center. First-visit scores are supported at positions 0 and 7 of nine. With s = 3 every linear window of length six scores at most one, below 6/5. The problem already occurs for nonnegative weights.
 
-Given the tour, pad the root once to obtain a cycle of length 2|V|. Maximize the sum of **distinct** vertex weights over cyclic windows of length 2s. Every vertex belongs to at least 2s windows by counting starts around one occurrence. For nonnegative weights, averaging gives the required fraction. Each window has a spanning tree and at most 2s distinct vertices. The sign condition is essential for this averaging step. Lemma 25 still needs the geometric reconstruction and cost proof. Theorems 8, 26–28 remain open.
+Given the tour, pad the root once to obtain a cycle of length 2|V|. Maximize the sum of **distinct** vertex weights over cyclic windows of length 2s. Every vertex belongs to at least 2s windows by counting starts around one occurrence. For nonnegative weights, averaging gives the required fraction. Each window has a spanning tree and at most 2s distinct vertices. The sign condition is essential for this averaging step.
+
+### Lemma 25 and the four-piece issue on pp. 28–30
+
+On an n × n grid, d = n². [Grid](Grid.lean) builds a hierarchical histogram by cutting a rectangle horizontally or vertically into nonempty children. A leaf spans its indicator. [SplitEnergy](SplitEnergy.lean) proves additivity of squared projection norms on disjoint children. Write E for this energy.
+
+Algorithm 5 line 11 and the proof on p. 29 count four boundary **cuts** as four **pieces**. A subtree of r actual splits has r+1 leaves when the artificial root is absent. Replacing an interior rectangle by a histogram with i leaves can cost i+4 pieces in all. The [surround](Grid.lean#L96) construction includes the outside strips and skips empty ones.
+
+On p. 30 the proof of Theorem 26 uses peak squared entry ≤ optimal energy for k ≥ 4. [four_failure](Interior.lean) disproves that step at k = 4 on the unit center spike in a 3 × 3 grid. Each split along the center path separates at most one of its four axial neighbors. With at most three splits some neighbor must have the same fitted value as the center. The residual is strictly positive, so the captured energy is strictly below one. [pixel](Plans.lean) proves five pieces always suffice. This counterexample concerns the proof step. The allowed output budget in Theorem 26 is larger.
+
+**Exact fraction with revised pruning.** [Fringe](Fringe.lean) avoids both the window score and split counting problems. Start with m leaves, 1 ≤ s ≤ m, and target T = s E/m. Maintain m T ≤ s E for the current tree.
+
+- When m > 3s, descend to a minimal subtree with more than s leaves. Its size i satisfies s < i ≤ 2s. If it reaches T, surround it. Otherwise collapse it to one leaf. The new tree loses at least s leaves and at most T energy, preserving the invariant and at least s leaves.
+- When 2s < m ≤ 3s, use threshold m−2s instead. The subtree and the collapsed remainder each have at most 2s leaves. Their energies sum to at least E ≥ 2T, so one works.
+- When m ≤ 2s the whole tree suffices.
+
+Thus the original fraction and 2s+4 piece bound hold by a different selection rule. The proof gives existence and does not certify the O(d) runtime of FindSubhistogram.
+
+### Theorem 26 and Algorithm 4
+
+[Plans](Plans.lean) proves finiteness and constructs an exact maximizer satisfying (24) at all nonnegative prices, for any α ≥ 1. [Head](Head.lean) works with **any** such oracle. For n,k ≥ 1 and 0 < τ < 1, its output has at most 4αk/τ+4 leaves and at least (1−τ)H energy for every feasible k-piece comparator of energy H.
+
+Normalize price by t = λ/α and put A = αk. For the response energy h and size m, (24) gives h ≥ H+t(m−A). Return a single leaf for zero input. Otherwise accept the price-zero answer if m ≤ 2A/τ. If it exceeds the cap, [bisect](PriceSearch.lean) between 0 and ‖x‖²/A. The upper endpoint is under budget by comparison with one leaf. After j = ⌈log₂(2d/τ)⌉ steps, keep the best of three candidates.
+
+1. The five-piece peak candidate captures at least ‖x‖²/d. If this fails to cover H, the final bracket [l,u] satisfies (u−l)A ≤ τH/2.
+2. If lA ≤ τH/2, the right response captures at least H−uA ≥ (1−τ)H.
+3. Otherwise trim the left response with s = ⌊2A/τ⌋. [Harvest](Harvest.lean) combines child residuals of at most s leaves each, collapsing a block only when it has more than s leaves and falls below target. It gives fraction s/(m+s), sufficient here because sτ ≥ (1−τ)2A. [Density](Density.lean) proves the rounding and both endpoint estimates.
+
+[QueryTree](QueryTree.lean) represents this search by a decision tree with at most j+3 oracle calls, including the two endpoint re-queries. Its evaluation equals the proved map for every oracle. The tree allows noncomputable selection of pruning witnesses and exact real comparisons. This establishes query complexity only. The fast oracle and total runtime in Theorem 26 remain unverified.
+
+### Theorems 7, 8 and 28
+
+[GridTail](GridTail.lean) lifts (24) using minimum representing cost and obtains a positive squared residual gap by finiteness. [ProjectionPair](ProjectionPair.lean) gives both projection maps for 0 < ε < 1. With the exact oracle the norm factors are 1−ε and 1+ε, with respective budgets 4K/ε+4 and (1+1/ε)K. For hierarchical comparators K = k. For k arbitrary rectangles, even overlapping, [Refinement](Refinement.lean) cuts at the endpoints on both axes, proving K = (2k+1)². The cited 4k conversion for tilings on p. 22 and near-linear implementation remain gaps. In particular the finite oracle and gap construction may require exhaustive search.
+
+[Dictionary](Dictionary.lean) encodes a rectangle by four endpoints in {0,…,n}. Its indicator spans the same line as the normalized nonempty tile. Empty codes allow padding. Every hierarchical k-piece model embeds in such a span, and arbitrary tilings are included by their tile indicators. The dimension is at most k and there are at most (n+1)^(4k) ordered codes. For 0 < δ ≤ 2 and failure tolerance ρ > 0, a normalized dense Gaussian map with positive row count at least
+
+    128 log((n+1)^(4k) 40000^k · 2/ρ) / δ²
+
+has simultaneous RIP on all these spans with failure probability at most ρ. Theorem 28 remains partial because the bound lacks the sharper log(d/k) dependence and the construction lacks O(d log d + k² polylog d) multiplication.

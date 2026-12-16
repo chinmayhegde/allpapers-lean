@@ -4,7 +4,7 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-74 direct · 118 partial · 43 corrected · 3 refuted · 31 open
+74 direct · 120 partial · 45 corrected · 3 refuted · 27 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
 
@@ -12,7 +12,7 @@ The [Depth update](Depth/Papers/Depth/README.md) proves scalar stopping times an
 
 The [ApproxModels update](ApproxModels/Papers/ApproxModels/README.md) proves the CEMD head guarantee, checks the boosting runtime, corrects support counting and addition, and derives uniform Gaussian recovery with explicit sample bounds. The [GAN review](GAN/Papers/GAN/README.md) explains why zero slack alone cannot repair Theorem 2.2.
 
-The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive head boosting and AS-IHT error bounds, checks counterexamples to the printed guarantees and repairs the histogram tail search.
+The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive head boosting and AS-IHT error bounds, checks counterexamples to the printed guarantees and repairs the histogram head and tail searches. It gives a sharp pruning guarantee, a five-piece pixel construction and dense Gaussian RIP for rectangle spans.
 
 The [MatrixQueries update](MatrixQueries/Papers/MatrixQueries/README.md) proves adaptive filtering and Gaussian initialization, corrects the binary search and verifies the resulting (3+ε) approximation guarantee.
 
@@ -40,7 +40,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [NuMax: A Convex Approach for Learning Near-Isometric Linear Embeddings](NuMax/README.md) | 40 | 1,208 | Pass | `1f67b0b0583c366a` |
 | [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 52 | 1,616 | Pass | `8b14b258ef5d3c2c` |
 | [A Nearly-Linear Time Framework for Graph-Structured Sparsity](Graph/README.md) | 52 | 1,949 | Pass | `9fc0c21e62a8017d` |
-| [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 42 | 1,346 | Pass | `9534be9bb5534a39` |
+| [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 56 | 1,713 | Pass | `45790625c1772c97` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
 | [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 48 | 1,340 | Pass | `ba2329c6ef5a8243` |
 | [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 34 | 318 | Pass | `9c86e11d0317142f` |

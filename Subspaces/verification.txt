@@ -1,5 +1,4 @@
-✔ [2584/2586] Built Papers.Subspaces.Histogram
-✔ [2585/2586] Built Papers
+✔ [2599/2600] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Graph.Boost 33
@@ -42,6 +41,20 @@ AUDIT Papers.Subspaces.Counterexamples 9
 AUDIT Papers.Subspaces.Histogram 39
 AUDIT Papers.Subspaces.LowRank 14
 AUDIT Papers.Subspaces.Windows 9
+AUDIT Papers.Subspaces.Density 5
+AUDIT Papers.Subspaces.Grid 82
+AUDIT Papers.Subspaces.Dictionary 23
+AUDIT Papers.Subspaces.SplitEnergy 14
+AUDIT Papers.Subspaces.Harvest 19
+AUDIT Papers.Subspaces.Fringe 28
+AUDIT Papers.Subspaces.Plans 38
+AUDIT Papers.Subspaces.GridTail 18
+AUDIT Papers.Subspaces.PriceSearch 24
+AUDIT Papers.Subspaces.Head 22
+AUDIT Papers.Subspaces.Interior 14
+AUDIT Papers.Subspaces.Refinement 18
+AUDIT Papers.Subspaces.ProjectionPair 14
+AUDIT Papers.Subspaces.QueryTree 48
 AUDIT Papers 0
-Checked 1346 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 42 Lean modules compiled and audited.
+Checked 1713 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 56 Lean modules compiled and audited.
