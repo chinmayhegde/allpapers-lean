@@ -69,3 +69,12 @@ Base `14236ee0fe8d8e012ea79f1ad7b140a5b1e77efe`. Open 54 → 45, partial 118 →
 - Lean 4.19.0 passed [Depth](Depth/verification.txt) with 11 modules and 66 declarations and [Attention](Attention/verification.txt) with 6 modules and 144 declarations. Only the three permitted axioms appeared. The root index and whitespace checks passed.
 
 All eight initially open projects have had a turn. Next revisit MatrixQueries adaptive sampling or the ApproxModels CEMD head algorithm. For Depth use the band estimate to derive Lemma 14 with a time controlled by the smallest target.
+
+## 2026-12-16 · ApproxModels, CEMD recovery
+
+Base `8d1d37269ce5d4c39f7f62cc89368275c62004f0`. Open 45 → 39, partial 116 → 117, direct 69 → 71, corrected 36 → 39, refuted 3 unchanged.
+
+- [Theorems 18 and 26](ApproxModels/Coverage.md) now match directly. Masked reads and buffered indices give the boosting time bound. Completing overlapping paths proves head feasibility and a charging argument gives half the optimal mass.
+- [Corrections to Theorems 23, 24 and 27](ApproxModels/Papers/ApproxModels/README.md) retain the linear term at B = k, require enough rows for exact completion and count the zero-budget state.
+- Theorems 1 and 37 moved to partial. Fact 6 and Theorem 36 gained finite Gaussian sampling and full query bounds. Uniform ℓ₂ recovery includes noiseless convergence, with doubled head sparsity and an explicit row bound. RIP-1, general flow integrality, efficient solver time and control of intermediate dynamic ranges remain. Next rotate to MatrixQueries adaptive sampling or LowRank sensing concentration.
+- [Lean 4.19.0 audit](ApproxModels/verification.txt) passed for 52 modules and 1,616 declarations with only the three permitted axioms. Root index and whitespace checks passed.

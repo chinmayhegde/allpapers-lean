@@ -1,13 +1,5 @@
-✔ [2576/2586] Built Papers.ApproxModels.Supports
-✔ [2577/2586] Built Papers.ApproxModels.IHT
-✔ [2578/2586] Built Papers.ApproxModels.Boost
-✔ [2579/2586] Built Papers.ApproxModels.CoSaMP
-✔ [2580/2586] Built Papers.ApproxModels.Threshold
-✔ [2581/2586] Built Papers.ApproxModels.Transport
-✔ [2582/2586] Built Papers.ApproxModels.Prices
-✔ [2583/2586] Built Papers.ApproxModels.Tail
-✔ [2584/2586] Built Papers.ApproxModels.Certificates
-✔ [2585/2586] Built Papers
+✔ [2604/2606] Built Papers.ApproxModels.Rate
+✔ [2605/2606] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Graph.Boost 33
@@ -50,6 +42,16 @@ AUDIT Papers.ApproxModels.Transport 22
 AUDIT Papers.ApproxModels.Prices 16
 AUDIT Papers.ApproxModels.Tail 18
 AUDIT Papers.ApproxModels.Certificates 36
+AUDIT Papers.ApproxModels.Unstack 29
+AUDIT Papers.ApproxModels.Completion 27
+AUDIT Papers.ApproxModels.Program 52
+AUDIT Papers.ApproxModels.Greedy 27
+AUDIT Papers.ApproxModels.Counting 25
+AUDIT Papers.ApproxModels.Budgets 13
+AUDIT Papers.ApproxModels.Oracles 7
+AUDIT Papers.ApproxModels.Sampling 22
+AUDIT Papers.ApproxModels.Access 72
+AUDIT Papers.ApproxModels.Rate 15
 AUDIT Papers 0
-Checked 1327 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 42 Lean modules compiled and audited.
+Checked 1616 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 52 Lean modules compiled and audited.

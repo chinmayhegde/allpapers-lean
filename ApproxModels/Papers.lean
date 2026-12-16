@@ -9,3 +9,13 @@ import Papers.ApproxModels.Transport
 import Papers.ApproxModels.Prices
 import Papers.ApproxModels.Tail
 import Papers.ApproxModels.Certificates
+import Papers.ApproxModels.Unstack
+import Papers.ApproxModels.Completion
+import Papers.ApproxModels.Program
+import Papers.ApproxModels.Greedy
+import Papers.ApproxModels.Counting
+import Papers.ApproxModels.Budgets
+import Papers.ApproxModels.Oracles
+import Papers.ApproxModels.Sampling
+import Papers.ApproxModels.Access
+import Papers.ApproxModels.Rate

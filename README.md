@@ -4,13 +4,13 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-69 direct · 116 partial · 36 corrected · 3 refuted · 45 open
+71 direct · 117 partial · 39 corrected · 3 refuted · 39 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
 
 The [Depth update](Depth/Papers/Depth/README.md) proves scalar stopping times and corrects two recurrence errors. The [Attention review](Attention/Papers/Attention/README.md) checks the sliding-window coverage failure and a replacement reduction.
 
-The [ApproxModels update](ApproxModels/Papers/ApproxModels/README.md) checks AM-IHT, head boosting and the constrained earth mover tail search. The [GAN review](GAN/Papers/GAN/README.md) explains why zero slack alone cannot repair Theorem 2.2.
+The [ApproxModels update](ApproxModels/Papers/ApproxModels/README.md) proves the CEMD head guarantee, checks the boosting runtime, corrects support counting and addition, and derives uniform Gaussian recovery with explicit sample bounds. The [GAN review](GAN/Papers/GAN/README.md) explains why zero slack alone cannot repair Theorem 2.2.
 
 The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive head boosting and AS-IHT error bounds, checks counterexamples to the printed guarantees and repairs the histogram tail search.
 
@@ -38,7 +38,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [Signal Recovery on Incoherent Manifolds](Incoherent/README.md) | 10 | 173 | Pass | `d2d6dfbdc33cbb07` |
 | [Nearly Linear-Time Model-Based Compressive Sensing](Tree/README.md) | 14 | 403 | Pass | `af945d34918baf25` |
 | [NuMax: A Convex Approach for Learning Near-Isometric Linear Embeddings](NuMax/README.md) | 40 | 1,208 | Pass | `1f67b0b0583c366a` |
-| [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 42 | 1,327 | Pass | `1b757987577c14dc` |
+| [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 52 | 1,616 | Pass | `8b14b258ef5d3c2c` |
 | [A Nearly-Linear Time Framework for Graph-Structured Sparsity](Graph/README.md) | 52 | 1,949 | Pass | `9fc0c21e62a8017d` |
 | [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 42 | 1,346 | Pass | `9534be9bb5534a39` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
