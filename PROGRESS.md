@@ -34,4 +34,12 @@ Base `e8e671dcd99ced7d39555ad69017d5bc0d21ba43`. Open 78 → 72, partial 125 →
 - Theorem 5 and Corollary 7 gained joint projection and changing-score estimates. Theorems 6, 8 and 10 moved to partial. Rotated approximate directions, sensing RIP probability, covariance concentration and log-determinant domain control remain unresolved.
 - [Lean 4.19.0 audit](LowRank/verification.txt) passed for 12 modules and 107 declarations using only the three allowed axioms. Root index and whitespace checks passed.
 
-Next target is MatrixQueries, starting with sign sketches and the detection and survival claims. Then rotate through Subspaces, ApproxModels and Depth.
+## 2026-12-16 · MatrixQueries
+
+Base `e3c4eaabbc9ac4424690bf973db2a4b9a0c29abf`. Open 72 → 70, partial 127 → 125, direct 44 → 46, corrected 23 → 25, refuted 3 unchanged.
+
+- [Claims 1 and 5](MatrixQueries/Coverage.md) now match directly. Independent sign products and scalar median estimates achieve the finite-family guarantee. The all-ones 2 × 2 matrix gives variance 48 against the claimed 16 in (24). The replacement bound preserves the rate.
+- [Fact 1 and Claim 2](MatrixQueries/Papers/MatrixQueries/README.md) have corrected budgets. One sign column can fail surely under the printed log threshold. Theorem 3 gained right detection, left reuse, sampling without replacement and shrinkage. The adaptive loop and optimized cost remain partial.
+- [Lean 4.19.0 audit](MatrixQueries/verification.txt) passed for 48 modules and 1,284 declarations using only the allowed axioms. The root index and whitespace checks passed.
+
+Next target is Subspaces, especially Theorems 5–9 and Lemma 13. Then rotate through ApproxModels and Depth.

@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-44 direct · 127 partial · 23 corrected · 3 refuted · 72 open
+46 direct · 125 partial · 25 corrected · 3 refuted · 70 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [MatrixQueries update](MatrixQueries/Papers/MatrixQueries/README.md) proves sign and scalar query guarantees, corrects a fourth-moment calculation and checks adaptive filtering estimates.
 
 The [LowRank update](LowRank/Papers/LowRank/README.md) proves exact truncation and singular-value perturbation, checks two counterexamples and derives a corrected PSD descent rate.
 
@@ -46,4 +48,4 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [On The Computational Complexity of Self-Attention](Attention/README.md) | 5 | 125 | Pass | `da30729f20c747cc` |
 | [On The Fine-Grained Hardness of Inverting Generative Models](Inversion/README.md) | 3 | 49 | Pass | `75d76b9ce3699b9c` |
 | [Agnostic Active Learning of Single Index Models with Linear Sample Complexity](SingleIndex/README.md) | 76 | 1,941 | Pass | `4ef8d7a0061094a2` |
-| [Query Efficient Structured Matrix Learning](MatrixQueries/README.md) | 35 | 1,160 | Pass | `71ce7538428c916c` |
+| [Query Efficient Structured Matrix Learning](MatrixQueries/README.md) | 48 | 1,284 | Pass | `bd171ad384a5a0a7` |

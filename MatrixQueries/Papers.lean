@@ -1,1 +1,14 @@
 import Papers.MatrixQueries.Main
+import Papers.MatrixQueries.Uniform
+import Papers.MatrixQueries.Bits
+import Papers.MatrixQueries.Quadratic
+import Papers.MatrixQueries.SignSketch
+import Papers.MatrixQueries.Selection
+import Papers.MatrixQueries.Batches
+import Papers.MatrixQueries.Filter
+import Papers.MatrixQueries.Bilinear
+import Papers.MatrixQueries.Averaging
+import Papers.MatrixQueries.Median
+import Papers.MatrixQueries.VMV
+import Papers.MatrixQueries.Reuse
+import Papers.MatrixQueries.Sampling

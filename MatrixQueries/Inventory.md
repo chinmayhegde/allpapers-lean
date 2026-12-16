@@ -361,3 +361,129 @@ Each module below belongs to this build, including shared results.
 - [`pseudo`](Papers/Restricted.lean#L53)
 - [`leakage`](Papers/Restricted.lean#L68)
 - [`merger`](Papers/Restricted.lean#L84)
+
+## [Papers.MatrixQueries.Uniform](Papers/MatrixQueries/Uniform.lean)
+
+- [`Sign.av`](Papers/MatrixQueries/Uniform.lean#L17)
+- [`Sign.bit`](Papers/MatrixQueries/Uniform.lean#L19)
+- [`Sign.prob`](Papers/MatrixQueries/Uniform.lean#L21)
+- [`Sign.av_mono`](Papers/MatrixQueries/Uniform.lean#L23)
+- [`Sign.av_add`](Papers/MatrixQueries/Uniform.lean#L26)
+- [`Sign.av_sub`](Papers/MatrixQueries/Uniform.lean#L29)
+- [`Sign.av_mul`](Papers/MatrixQueries/Uniform.lean#L32)
+- [`Sign.av_const`](Papers/MatrixQueries/Uniform.lean#L35)
+- [`Sign.av_sum`](Papers/MatrixQueries/Uniform.lean#L39)
+- [`Sign.av_equiv`](Papers/MatrixQueries/Uniform.lean#L44)
+- [`Sign.av_pair`](Papers/MatrixQueries/Uniform.lean#L47)
+- [`Sign.av_power`](Papers/MatrixQueries/Uniform.lean#L52)
+- [`Sign.bit_nonneg`](Papers/MatrixQueries/Uniform.lean#L59)
+- [`Sign.prob_nonneg`](Papers/MatrixQueries/Uniform.lean#L61)
+- [`Sign.union`](Papers/MatrixQueries/Uniform.lean#L64)
+- [`Sign.prob_or`](Papers/MatrixQueries/Uniform.lean#L77)
+- [`Sign.prob_all`](Papers/MatrixQueries/Uniform.lean#L88)
+
+## [Papers.MatrixQueries.Bits](Papers/MatrixQueries/Bits.lean)
+
+- [`Sign.sign`](Papers/MatrixQueries/Bits.lean#L9)
+- [`Sign.dot`](Papers/MatrixQueries/Bits.lean#L11)
+- [`Sign.energy`](Papers/MatrixQueries/Bits.lean#L13)
+- [`Sign.energy_nn`](Papers/MatrixQueries/Bits.lean#L16)
+- [`Sign.flip`](Papers/MatrixQueries/Bits.lean#L21)
+- [`Sign.condition_bit`](Papers/MatrixQueries/Bits.lean#L27)
+- [`Sign.moments`](Papers/MatrixQueries/Bits.lean#L48)
+
+## [Papers.MatrixQueries.Quadratic](Papers/MatrixQueries/Quadratic.lean)
+
+- [`Sign.step_exp`](Papers/MatrixQueries/Quadratic.lean#L11)
+- [`Sign.tilt_bound`](Papers/MatrixQueries/Quadratic.lean#L24)
+- [`Sign.mass`](Papers/MatrixQueries/Quadratic.lean#L51)
+- [`Sign.sample`](Papers/MatrixQueries/Quadratic.lean#L53)
+- [`Sign.mass_nn`](Papers/MatrixQueries/Quadratic.lean#L55)
+- [`Sign.mass_zero`](Papers/MatrixQueries/Quadratic.lean#L57)
+- [`Sign.sample_mgf`](Papers/MatrixQueries/Quadratic.lean#L65)
+
+## [Papers.MatrixQueries.SignSketch](Papers/MatrixQueries/SignSketch.lean)
+
+- [`Sign.estimate`](Papers/MatrixQueries/SignSketch.lean#L10)
+- [`Sign.error`](Papers/MatrixQueries/SignSketch.lean#L13)
+- [`Sign.approx`](Papers/MatrixQueries/SignSketch.lean#L15)
+- [`Sign.risk`](Papers/MatrixQueries/SignSketch.lean#L17)
+- [`Sign.tail`](Papers/MatrixQueries/SignSketch.lean#L19)
+- [`Sign.two_tails`](Papers/MatrixQueries/SignSketch.lean#L46)
+- [`Sign.norm_bounds`](Papers/MatrixQueries/SignSketch.lean#L61)
+- [`Sign.sketch`](Papers/MatrixQueries/SignSketch.lean#L72)
+- [`Sign.risk_budget`](Papers/MatrixQueries/SignSketch.lean#L83)
+- [`Sign.fact1`](Papers/MatrixQueries/SignSketch.lean#L94)
+- [`Sign.one_column_failure`](Papers/MatrixQueries/SignSketch.lean#L104)
+
+## [Papers.MatrixQueries.Selection](Papers/MatrixQueries/Selection.lean)
+
+- [`Sign.pick`](Papers/MatrixQueries/Selection.lean#L9)
+- [`Sign.accurate`](Papers/MatrixQueries/Selection.lean#L11)
+- [`Sign.select_bound`](Papers/MatrixQueries/Selection.lean#L14)
+- [`Sign.query`](Papers/MatrixQueries/Selection.lean#L38)
+- [`Sign.query_sub`](Papers/MatrixQueries/Selection.lean#L41)
+- [`Sign.residual`](Papers/MatrixQueries/Selection.lean#L46)
+- [`Sign.residual_eq`](Papers/MatrixQueries/Selection.lean#L49)
+- [`Sign.sign_select`](Papers/MatrixQueries/Selection.lean#L57)
+
+## [Papers.MatrixQueries.Batches](Papers/MatrixQueries/Batches.lean)
+
+- [`Sign.av_pi`](Papers/MatrixQueries/Batches.lean#L9)
+- [`Sign.av_coord`](Papers/MatrixQueries/Batches.lean#L17)
+- [`Sign.prob_any`](Papers/MatrixQueries/Batches.lean#L25)
+- [`Sign.lower_tail`](Papers/MatrixQueries/Batches.lean#L35)
+- [`Sign.Good`](Papers/MatrixQueries/Batches.lean#L59)
+- [`Sign.batch`](Papers/MatrixQueries/Batches.lean#L64)
+
+## [Papers.MatrixQueries.Filter](Papers/MatrixQueries/Filter.lean)
+
+- [`Sign.candidates`](Papers/MatrixQueries/Filter.lean#L12)
+- [`Sign.filter_budget`](Papers/MatrixQueries/Filter.lean#L16)
+- [`Sign.filter_success`](Papers/MatrixQueries/Filter.lean#L32)
+- [`Sign.detect`](Papers/MatrixQueries/Filter.lean#L70)
+
+## [Papers.MatrixQueries.Bilinear](Papers/MatrixQueries/Bilinear.lean)
+
+- [`Sign.mixed`](Papers/MatrixQueries/Bilinear.lean#L9)
+- [`Sign.sample_moments`](Papers/MatrixQueries/Bilinear.lean#L34)
+- [`Sign.Bits`](Papers/MatrixQueries/Bilinear.lean#L47)
+- [`Sign.bilinear`](Papers/MatrixQueries/Bilinear.lean#L49)
+- [`Sign.bilinear_sub`](Papers/MatrixQueries/Bilinear.lean#L51)
+- [`Sign.bilinear_moments`](Papers/MatrixQueries/Bilinear.lean#L55)
+- [`Sign.fourth_failure`](Papers/MatrixQueries/Bilinear.lean#L71)
+
+## [Papers.MatrixQueries.Averaging](Papers/MatrixQueries/Averaging.lean)
+
+- [`Sign.av_cross`](Papers/MatrixQueries/Averaging.lean#L9)
+- [`Sign.variance_sum`](Papers/MatrixQueries/Averaging.lean#L23)
+- [`Sign.block`](Papers/MatrixQueries/Averaging.lean#L40)
+- [`Sign.within`](Papers/MatrixQueries/Averaging.lean#L42)
+- [`Sign.block_bound`](Papers/MatrixQueries/Averaging.lean#L44)
+
+## [Papers.MatrixQueries.Median](Papers/MatrixQueries/Median.lean)
+
+- [`Sign.eligible`](Papers/MatrixQueries/Median.lean#L9)
+- [`Sign.eligible_mem`](Papers/MatrixQueries/Median.lean#L12)
+- [`Sign.median`](Papers/MatrixQueries/Median.lean#L18)
+- [`Sign.median_good`](Papers/MatrixQueries/Median.lean#L20)
+- [`Sign.amplify`](Papers/MatrixQueries/Median.lean#L45)
+
+## [Papers.MatrixQueries.VMV](Papers/MatrixQueries/VMV.lean)
+
+- [`Sign.vmv_score`](Papers/MatrixQueries/VMV.lean#L10)
+- [`Sign.vmv_bound`](Papers/MatrixQueries/VMV.lean#L14)
+- [`Sign.vmv_select`](Papers/MatrixQueries/VMV.lean#L30)
+
+## [Papers.MatrixQueries.Reuse](Papers/MatrixQueries/Reuse.lean)
+
+- [`Sign.scaled`](Papers/MatrixQueries/Reuse.lean#L12)
+- [`Sign.scaled_energy`](Papers/MatrixQueries/Reuse.lean#L15)
+- [`Sign.left_reuse`](Papers/MatrixQueries/Reuse.lean#L26)
+- [`Sign.shrink`](Papers/MatrixQueries/Reuse.lean#L60)
+
+## [Papers.MatrixQueries.Sampling](Papers/MatrixQueries/Sampling.lean)
+
+- [`Sign.choose_decay`](Papers/MatrixQueries/Sampling.lean#L10)
+- [`Sign.miss_exact`](Papers/MatrixQueries/Sampling.lean#L32)
+- [`Sign.miss`](Papers/MatrixQueries/Sampling.lean#L58)
