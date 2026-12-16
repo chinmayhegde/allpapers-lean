@@ -9,4 +9,13 @@ Base `52ecd611324a222f193e37fdc993fe2c6d5a0bd5` on `proofs/dudley-and-coverage`.
 - Corollary 2 went from open to partial. The conditional result combines component secant nets, extends finite distortion to sum RIP and gives an explicit uniform failure bound. Gaussian normalization and tails, geometry-dependent cone cover sizes and the extra smallness requirement remain.
 - [Clean Lean 4.19.0 audit](Incoherent/verification.txt) passed for 10 modules and 173 declarations with only the three allowed axioms. The root index and whitespace checks passed.
 
-Next turn for open labels goes to StructuredPhase, Theorems 3.1 and 4.1. Then rotate through Tree, LowRank, MatrixQueries, Subspaces, ApproxModels and Depth. Also revisit partial-only papers as prerequisites allow.
+## 2026-12-15 · StructuredPhase
+
+Base `610c3fd4abacad55a78a1068b99e6b5c3ec8f3f6`. Open 88 → 86, partial 126 → 126, corrected 17 → 19. Direct and refuted unchanged.
+
+- [Theorems 3.1 and 4.1](StructuredPhase/Coverage.md) moved from open to partial. Proved support capture, spectral alignment, Gaussian power control and a combined bound conditional on individual fourth-moment tails. Derive those tails and a sharper block score concentration estimate to reach the stated initialization sample counts.
+- [Appendix D](StructuredPhase/Papers/StructuredPhase/README.md) uses a false lower bound before (32). Lean checks the 16-coordinate example and a squared-score replacement. The probabilistic theorem remains unresolved.
+- Theorems 3.2 and 4.2 now have corrected local formulations. One Gaussian event covers all subsequent iterations up to sign, with factor 0.85, radius 10⁻¹⁷, explicit sample size and exponential failure bound. Algorithm 5 uses L ≥ 4 for the printed residual, including L = 5, or L ≥ 1 with a warm residual. Both include the final refit.
+- [Lean 4.19.0 audit](StructuredPhase/verification.txt) passed for 48 modules, 1,340 declarations and only the three allowed axioms. Root index and whitespace checks passed.
+
+Next target is Tree, starting with Lemma 1, Theorem 1 and Corollary 1. Then rotate through LowRank, MatrixQueries, Subspaces, ApproxModels and Depth. Revisit partial-only papers as prerequisites allow.

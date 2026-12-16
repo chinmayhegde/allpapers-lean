@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-35 direct · 126 partial · 17 corrected · 3 refuted · 88 open
+35 direct · 126 partial · 19 corrected · 3 refuted · 86 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [StructuredPhase update](StructuredPhase/Papers/StructuredPhase/README.md) proves Gaussian descent with explicit local conditions and reduces spectral initialization to moment bounds.
 
 The [Incoherent update](Incoherent/Papers/Incoherent/README.md) proves sparse SPIN recovery, corrects noisy bounds and gives a conditional random measurement result. See [progress](PROGRESS.md) for the remaining gaps.
 
@@ -28,7 +30,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [A Nearly-Linear Time Framework for Graph-Structured Sparsity](Graph/README.md) | 52 | 1,949 | Pass | `9fc0c21e62a8017d` |
 | [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 35 | 1,158 | Pass | `a635fdcfcf7d8414` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
-| [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 40 | 1,220 | Pass | `769a38d95dafd853` |
+| [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 48 | 1,340 | Pass | `ba2329c6ef5a8243` |
 | [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 4 | 14 | Pass | `f6d8c12cbdd92dfb` |
 | [Solving Linear Inverse Problems Using GAN Priors: An Algorithm with Provable Guarantees](GAN/README.md) | 42 | 1,206 | Pass | `cf0b53ab3b2e75df` |
 | [Phase Retrieval for Signals in Unions of Subspaces](UnionPhase/README.md) | 39 | 1,218 | Pass | `5c38c5875f35b2be` |

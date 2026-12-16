@@ -1,1 +1,9 @@
 import Papers.StructuredPhase.Main
+import Papers.StructuredPhase.Selection
+import Papers.StructuredPhase.Spectral
+import Papers.StructuredPhase.Initialize
+import Papers.StructuredPhase.Entries
+import Papers.StructuredPhase.Descent
+import Papers.StructuredPhase.Rates
+import Papers.StructuredPhase.Families
+import Papers.StructuredPhase.Pipeline

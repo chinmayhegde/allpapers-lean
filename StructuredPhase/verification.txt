@@ -1,43 +1,8 @@
-✔ [2536/2584] Built Papers.Core
-✔ [2540/2584] Built Papers.Graph.Audit
-✔ [2541/2584] Built Papers.Rate
-✔ [2542/2584] Built Papers.Graph.Events
-✔ [2543/2584] Built Papers.Graph.Growth.Forest
-✔ [2544/2584] Built Papers.ModelCS.Deterministic
-✔ [2545/2584] Built Papers.Graph.Boost
-✔ [2548/2584] Built Papers.Ball
-✔ [2549/2584] Built Papers.Graph.Search
-✔ [2550/2584] Built Papers.Graph.Growth.Expand
-✔ [2552/2584] Built Papers.Graph.Heap
-✔ [2553/2584] Built Papers.Graph.Growth.Charge
-✔ [2554/2584] Built Papers.ModelCS.Solver
-✔ [2555/2584] Built Papers.Restricted
-✔ [2556/2584] Built Papers.Graph.Growth.Net
-✔ [2558/2584] Built Papers.Graph.Dual
-✔ [2559/2584] Built Papers.Graph.Runtime
-✔ [2561/2584] Built Papers.Graph.Growth.Prune
-✔ [2562/2584] Built Papers.Graph.Growth.Algorithm
-✔ [2563/2584] Built Papers.ApproxModels.Main
-✔ [2564/2584] Built Papers.Graph.Growth.Gaussian
-✔ [2565/2584] Built Papers.Graph.Growth.Progress
-✔ [2566/2584] Built Papers.Graph.Recovery
-✔ [2567/2584] Built Papers.Graph.Forest
-✔ [2568/2584] Built Papers.Graph.Tour
-✔ [2569/2584] Built Papers.Graph.Cuts
-✔ [2570/2584] Built Papers.Graph.Decoder
-✔ [2571/2584] Built Papers.Graph.Coding
-✔ [2572/2584] Built Papers.Graph.Certified
-✔ [2573/2584] Built Papers.Graph.Sampling
-✔ [2574/2584] Built Papers.Graph.Growth.Recovery
-✔ [2575/2584] Built Papers.Graph.Growth.Uniform
-✔ [2576/2584] Built Papers.Graph.Growth.IID
-✔ [2577/2584] Built Papers.ModelCS.Random
-✔ [2578/2584] Built Papers.Embedding
-✔ [2579/2584] Built Papers.Phase.Moment
-✔ [2580/2584] Built Papers.Phase.Local
-✔ [2581/2584] Built Papers.Phase.Iteration
-✔ [2582/2584] Built Papers.StructuredPhase.Main
-✔ [2583/2584] Built Papers
+✔ [2587/2592] Built Papers.StructuredPhase.Descent
+✔ [2588/2592] Built Papers.StructuredPhase.Rates
+✔ [2589/2592] Built Papers.StructuredPhase.Families
+✔ [2590/2592] Built Papers.StructuredPhase.Pipeline
+✔ [2591/2592] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Graph.Boost 33
@@ -78,6 +43,14 @@ AUDIT Papers.Phase.Iteration 11
 AUDIT Papers.ModelCS.Solver 19
 AUDIT Papers.ModelCS.Random 8
 AUDIT Papers.StructuredPhase.Main 6
+AUDIT Papers.StructuredPhase.Selection 17
+AUDIT Papers.StructuredPhase.Spectral 19
+AUDIT Papers.StructuredPhase.Initialize 9
+AUDIT Papers.StructuredPhase.Entries 20
+AUDIT Papers.StructuredPhase.Descent 35
+AUDIT Papers.StructuredPhase.Rates 4
+AUDIT Papers.StructuredPhase.Families 11
+AUDIT Papers.StructuredPhase.Pipeline 5
 AUDIT Papers 0
-Checked 1220 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 40 Lean modules compiled and audited.
+Checked 1340 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 48 Lean modules compiled and audited.
