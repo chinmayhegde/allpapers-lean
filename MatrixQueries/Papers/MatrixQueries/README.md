@@ -27,7 +27,50 @@ With probability greater than 1−δ the fixed comparator survives and every sur
 
 **Algorithm 2.** [detect](Filter.lean) establishes the right-sketch inequalities for a whole family in one iteration. The event holds simultaneously for any subset chosen from those data. [left_reuse](Reuse.lean) bounds failure in (4) by the size bound on the complete transcript union times the single-test probability. All other coins can be drawn first. The eventual transcript may depend on the left sketch. This covers arbitrary finite tables of tests determined independently of the left sketch.
 
-[Sampling](Sampling.lean) derives the exact miss probability for uniform sampling without replacement. For a fixed history with nonempty C and H ⊆ C of relative size at least a > 0, drawing min(q,|C|) representatives misses H with probability at most exp(−qa). [shrink](Reuse.lean) proves the deterministic implication of (13) and (14) for a rejected filter. [accuracy](Main.lean) checks the final minimax comparison. Theorem 3 remains partial. A complete proof must construct the random transcript tables from the actual loop, combine all failure events over iterations, and verify the optimized query count. The source proof ends at 1−4δ, so its internal error parameters also need rescaling.
+[Sampling](Sampling.lean) derives the exact miss probability for uniform sampling without replacement. For a fixed history with nonempty C and H ⊆ C of relative size at least a > 0, drawing min(q,|C|) representatives misses H with probability at most exp(−qa). [shrink](Reuse.lean) proves the deterministic implication of (13) and (14) for a rejected filter. [accuracy](Main.lean) checks the final minimax comparison.
+
+### Adaptive search and the query bound · December 16
+
+[Draws](Draws.lean) realizes uniform sampling without replacement by giving each iteration an independent row of random subsets indexed by the current pool. Only the entry for the actual pool is read. This finite product is a probability space, not a table that has to be materialized. The marginal proof handles the different sample spaces for different pool sizes.
+
+[Decision](Decision.lean) and [Round](Round.lean) compute the best sampled representative for each sketch and the minimax output using actual Frobenius distances. A rejected sketch leaves strictly fewer than a 1/d fraction whenever all large filters have been hit and the representative estimates are accurate. [Loop](Loop.lean) implements the adaptive loop with one shared left sketch. It indexes independent rows in reverse order. The proof first fixes every right sketch satisfying simultaneous detection and survival. At a fixed pool, a union bound covers sampling misses and the left estimates for at most q representatives on each of r sketches. A failed continuation can follow any of r rejected filters. Summing over these children works without ever conditioning the left sketch on the selected pool. The bound for t rounds is
+
+    t(2r·p(n) + k·p(nr)) + (r+1)^t r (exp(−q/d) + 2q·p(m)),
+    p(b) = exp(−b(ε/16)²/32).
+
+Here k is the family size, n is the width of one right batch and m is the left width. The optimal candidate remains in the pool on good events, while k < d^t precludes t successive rejections. The proof works also at zero error. Empty-pool behavior is arbitrary on bad events only. [Budget](Budget.lean) allocates δ/4 to each of the four failure terms. This fixes the source proof's final 1−4δ bookkeeping.
+
+**Query access.** [Queries](Queries.lean) constructs a decision tree before seeing any right products. The m left products give all representative scores by commuting the two sketch operations. The minimax distances cancel the target. A rejection uses only the n products for that selected filter. The depth index bounds right batches by t, and `execute_plan` proves equality with the analyzed loop. The results count matvecs, with no claim that enumerating the family is fast.
+
+**Theorem 3.** [Rates](Rates.lean) checks integer budgets for any t ≥ 1 with t² > log k. Set L = 1 + log(16/δ) + log t + log r + log(r+1) and require rL ≥ log k. With d = ⌈exp t⌉ and q = ⌈2 exp(t) tL⌉, the rounded widths satisfy
+
+    m + tn ≤ 192 tL/(ε/16)² + 1 + t.
+
+This gives the stated rate with t = ⌊√log k⌋+1 and r = t². The latter is a convenient choice for the number of sketches compared locally. The paper uses order log k / log log k, which also works with a sufficient constant for large k. More local comparisons do not add matvecs. The proof gives explicit sufficient parameters in place of unspecified large constants and unrounded loop endpoints. A singleton family needs no queries.
+
+## Claims 3 and 4 · pages 12–13
+
+[Sketch](Sketch.lean) now separates the tilt from the threshold in the Gaussian row argument. The earlier tilt and its bounds remain special cases. For a normalized two-column Gaussian projection and any real k ≥ 1, [Coarse](Coarse.lean) bounds the probability that the squared norm ratio is outside [1/(6k), 6k] by 0.499/k. The proof uses inequalities on energies, so zero matrices need no ratio convention. The lower and upper tails use tilts −3k and 2/5 with bounds 0.454/k and 0.045/k respectively.
+
+**Claim 3 remains partial.** Setting k = 1/δ gives the same order with 6 in place of 2. The sharper small-ball inequality in the citation is unresolved. No failure of the claim is inferred from this difference.
+
+**Claim 4 holds directly.** With k equal to the family size, union bounding over every residual gives one-trial failure below half, sufficient for the printed √(6k) scaling. [Amplify](Amplify.lean) checks the median of T independent trials using a product test with multipliers 1.002 and its reciprocal. The failure is at most exp(−T/10⁶). This deliberately conservative constant suffices for 2T right queries with T ≥ 10⁶ log(1/δ), rounded up. [Combined](Combined.lean) checks the residual identity for the two products and the conversion between Euclidean rows and matrix entries.
+
+## Theorem 1 and Algorithm 4 · pages 13–14
+
+[Grid](Grid.lean) checks three issues with the printed argument.
+
+1. **Invalid initialization.** Take scalar A = 0 and family {1,2}. Every normalized sign sketch preserves absolute values. Line 12 always prefers the zero initializer over either candidate. Even if no candidate passes, the returned zero is outside the family. This violates membership with probability one.
+2. **Untested terminal index.** The loop stops when L = R. With k = 2, ε = 1/2 and initial bound and OPT both 1, the first valid grid point is 61. Returning error 10 at every index below 61 and error 1 at 61 respects (15)–(16) with exact validation, yet every tested midpoint fails. These are admissible subroutine guarantees, not a claim about the probability of this specific transcript. The accuracy proof overlooks the surviving untested point.
+3. **Threshold arithmetic.** The product (1+ε/24)(3+ε/24) exceeds 3+ε/6 by ε²/576. Thus (15)–(16) alone do not force the printed test to pass at a valid bound.
+
+**Repair.** [Search](Search.lean) uses threshold 3+ε/5, evaluates the terminal index and returns that candidate. [Relative](Relative.lean) uses a fixed family member as fallback on a failed call. The right endpoint always passes and the lower endpoint stays at most (1+ε/12)OPT. This invariant needs no monotonicity of noisy tests. For final grid index R = ⌈log(6k)/log(1+ε/12)⌉, the trace uses at most ⌈log₂(R+1)⌉+1 calls including the final one. The hypothetical outputs on the whole grid may share randomness. A separate sign validation sketch is independent of them and uniform over all R+1 indices. Only visited calls need to run.
+
+[EndToEnd](EndToEnd.lean) proves family membership and error at most (3+ε)OPT except for total risk δ. It bounds conditional finite failure probability by a measurable function of the Gaussian tables whose integral is at most δ. The initializer gets δ/2, validation δ/4 and each potential adaptive call δ/(4(R+1)). The comparator is any minimizer and is used only in the proof. With validation width l and internal accuracy ε/24, the resulting query count is bounded by
+
+    2T + l + (⌈log₂(R+1)⌉+1)(m+tn).
+
+The proof preserves the approximation factor and query rate. The printed pseudocode itself fails, so this is classified as a correction. No new counterexample to the existential approximation guarantee was found. The remaining open labels concern the lower bounds, Gaussian conditioning and extension to linear or low-complexity families.
 
 ## Claim 5 · pages 25–26
 

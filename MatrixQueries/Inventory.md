@@ -332,9 +332,15 @@ Each module below belongs to this build, including shared results.
 
 ## [Papers.MatrixQueries.Sketch](Papers/MatrixQueries/Sketch.lean)
 
-- [`mgf_row`](Papers/MatrixQueries/Sketch.lean#L16)
-- [`one_tail`](Papers/MatrixQueries/Sketch.lean#L29)
-- [`sketch`](Papers/MatrixQueries/Sketch.lean#L92)
+- [`frob`](Papers/MatrixQueries/Sketch.lean#L9)
+- [`score`](Papers/MatrixQueries/Sketch.lean#L11)
+- [`tilted`](Papers/MatrixQueries/Sketch.lean#L13)
+- [`row_integral`](Papers/MatrixQueries/Sketch.lean#L16)
+- [`tilted_tail`](Papers/MatrixQueries/Sketch.lean#L29)
+- [`exponent`](Papers/MatrixQueries/Sketch.lean#L90)
+- [`mgf_row`](Papers/MatrixQueries/Sketch.lean#L93)
+- [`one_tail`](Papers/MatrixQueries/Sketch.lean#L97)
+- [`sketch`](Papers/MatrixQueries/Sketch.lean#L110)
 
 ## [Papers.ModelCS.Deterministic](Papers/ModelCS/Deterministic.lean)
 
@@ -466,8 +472,9 @@ Each module below belongs to this build, including shared results.
 - [`Sign.eligible`](Papers/MatrixQueries/Median.lean#L9)
 - [`Sign.eligible_mem`](Papers/MatrixQueries/Median.lean#L12)
 - [`Sign.median`](Papers/MatrixQueries/Median.lean#L18)
-- [`Sign.median_good`](Papers/MatrixQueries/Median.lean#L20)
-- [`Sign.amplify`](Papers/MatrixQueries/Median.lean#L45)
+- [`Sign.median_interval`](Papers/MatrixQueries/Median.lean#L20)
+- [`Sign.median_good`](Papers/MatrixQueries/Median.lean#L43)
+- [`Sign.amplify`](Papers/MatrixQueries/Median.lean#L51)
 
 ## [Papers.MatrixQueries.VMV](Papers/MatrixQueries/VMV.lean)
 
@@ -487,3 +494,131 @@ Each module below belongs to this build, including shared results.
 - [`Sign.choose_decay`](Papers/MatrixQueries/Sampling.lean#L10)
 - [`Sign.miss_exact`](Papers/MatrixQueries/Sampling.lean#L32)
 - [`Sign.miss`](Papers/MatrixQueries/Sampling.lean#L58)
+
+## [Papers.MatrixQueries.Grid](Papers/MatrixQueries/Grid.lean)
+
+- [`Sign.Grid.printed`](Papers/MatrixQueries/Grid.lean#L11)
+- [`Sign.Grid.outsider`](Papers/MatrixQueries/Grid.lean#L15)
+- [`Sign.Grid.scalar_sketch`](Papers/MatrixQueries/Grid.lean#L23)
+- [`Sign.Grid.threshold_gap`](Papers/MatrixQueries/Grid.lean#L32)
+- [`Sign.Grid.terminal_gap`](Papers/MatrixQueries/Grid.lean#L37)
+- [`Sign.Grid.locate`](Papers/MatrixQueries/Grid.lean#L55)
+- [`Sign.Grid.Trace`](Papers/MatrixQueries/Grid.lean#L63)
+- [`Sign.Grid.level`](Papers/MatrixQueries/Grid.lean#L72)
+- [`Sign.Grid.invariant`](Papers/MatrixQueries/Grid.lean#L74)
+
+## [Papers.MatrixQueries.Search](Papers/MatrixQueries/Search.lean)
+
+- [`Sign.Grid.top`](Papers/MatrixQueries/Search.lean#L10)
+- [`Sign.Grid.depth`](Papers/MatrixQueries/Search.lean#L11)
+- [`Sign.Grid.top_ok`](Papers/MatrixQueries/Search.lean#L13)
+- [`Sign.Grid.depth_ok`](Papers/MatrixQueries/Search.lean#L19)
+- [`Sign.Grid.accepts`](Papers/MatrixQueries/Search.lean#L26)
+- [`Sign.Grid.reduction`](Papers/MatrixQueries/Search.lean#L30)
+- [`Sign.Grid.validate`](Papers/MatrixQueries/Search.lean#L66)
+
+## [Papers.MatrixQueries.Draws](Papers/MatrixQueries/Draws.lean)
+
+- [`Sign.Adaptive.Cell`](Papers/MatrixQueries/Draws.lean#L10)
+- [`Sign.Adaptive.cellNE`](Papers/MatrixQueries/Draws.lean#L13)
+- [`Sign.Adaptive.Row`](Papers/MatrixQueries/Draws.lean#L16)
+- [`Sign.Adaptive.marginal`](Papers/MatrixQueries/Draws.lean#L18)
+- [`Sign.Adaptive.Coins`](Papers/MatrixQueries/Draws.lean#L39)
+- [`Sign.Adaptive.reps`](Papers/MatrixQueries/Draws.lean#L42)
+- [`Sign.Adaptive.sampled`](Papers/MatrixQueries/Draws.lean#L45)
+- [`Sign.Adaptive.leftOK`](Papers/MatrixQueries/Draws.lean#L58)
+- [`Sign.Adaptive.left_bound`](Papers/MatrixQueries/Draws.lean#L61)
+
+## [Papers.MatrixQueries.Decision](Papers/MatrixQueries/Decision.lean)
+
+- [`Sign.Adaptive.flat`](Papers/MatrixQueries/Decision.lean#L11)
+- [`Sign.Adaptive.norm_flat`](Papers/MatrixQueries/Decision.lean#L14)
+- [`Sign.Adaptive.commute`](Papers/MatrixQueries/Decision.lean#L19)
+- [`Sign.Adaptive.known`](Papers/MatrixQueries/Decision.lean#L29)
+- [`Sign.Adaptive.Batch`](Papers/MatrixQueries/Decision.lean#L34)
+- [`Sign.Adaptive.data`](Papers/MatrixQueries/Decision.lean#L35)
+- [`Sign.Adaptive.GoodRight`](Papers/MatrixQueries/Decision.lean#L38)
+- [`Sign.Adaptive.radius`](Papers/MatrixQueries/Decision.lean#L43)
+- [`Sign.Adaptive.minimax`](Papers/MatrixQueries/Decision.lean#L47)
+
+## [Papers.MatrixQueries.Round](Papers/MatrixQueries/Round.lean)
+
+- [`Sign.Adaptive.keep`](Papers/MatrixQueries/Round.lean#L9)
+- [`Sign.Adaptive.Covered`](Papers/MatrixQueries/Round.lean#L12)
+- [`Sign.Adaptive.cost`](Papers/MatrixQueries/Round.lean#L18)
+- [`Sign.Adaptive.local_bound`](Papers/MatrixQueries/Round.lean#L21)
+- [`Sign.Adaptive.winner`](Papers/MatrixQueries/Round.lean#L50)
+- [`Sign.Adaptive.decision`](Papers/MatrixQueries/Round.lean#L53)
+- [`Sign.Adaptive.round_ok`](Papers/MatrixQueries/Round.lean#L61)
+
+## [Papers.MatrixQueries.Loop](Papers/MatrixQueries/Loop.lean)
+
+- [`Sign.Adaptive.run`](Papers/MatrixQueries/Loop.lean#L13)
+- [`Sign.Adaptive.Success`](Papers/MatrixQueries/Loop.lean#L24)
+- [`Sign.Adaptive.tree_bound`](Papers/MatrixQueries/Loop.lean#L27)
+- [`Sign.Adaptive.theorem3`](Papers/MatrixQueries/Loop.lean#L82)
+
+## [Papers.MatrixQueries.Budget](Papers/MatrixQueries/Budget.lean)
+
+- [`Sign.Adaptive.tests`](Papers/MatrixQueries/Budget.lean#L9)
+- [`Sign.Adaptive.riskSum`](Papers/MatrixQueries/Budget.lean#L11)
+- [`Sign.Adaptive.risk_sum`](Papers/MatrixQueries/Budget.lean#L16)
+- [`Sign.Adaptive.budget`](Papers/MatrixQueries/Budget.lean#L42)
+
+## [Papers.MatrixQueries.Queries](Papers/MatrixQueries/Queries.lean)
+
+- [`Sign.Adaptive.rows`](Papers/MatrixQueries/Queries.lean#L10)
+- [`Sign.Adaptive.residuals`](Papers/MatrixQueries/Queries.lean#L13)
+- [`Sign.Adaptive.sub_scaled`](Papers/MatrixQueries/Queries.lean#L16)
+- [`Sign.Adaptive.observe`](Papers/MatrixQueries/Queries.lean#L25)
+- [`Sign.Adaptive.observe_eq`](Papers/MatrixQueries/Queries.lean#L33)
+- [`Sign.Adaptive.Plan`](Papers/MatrixQueries/Queries.lean#L66)
+- [`Sign.Adaptive.execute`](Papers/MatrixQueries/Queries.lean#L71)
+- [`Sign.Adaptive.plan`](Papers/MatrixQueries/Queries.lean#L75)
+- [`Sign.Adaptive.execute_plan`](Papers/MatrixQueries/Queries.lean#L88)
+
+## [Papers.MatrixQueries.Relative](Papers/MatrixQueries/Relative.lean)
+
+- [`Sign.Adaptive.Tape`](Papers/MatrixQueries/Relative.lean#L12)
+- [`Sign.Adaptive.call`](Papers/MatrixQueries/Relative.lean#L17)
+- [`Sign.Adaptive.acceptable`](Papers/MatrixQueries/Relative.lean#L22)
+- [`Sign.Adaptive.call_bound`](Papers/MatrixQueries/Relative.lean#L25)
+- [`Sign.Adaptive.relative`](Papers/MatrixQueries/Relative.lean#L48)
+- [`Sign.Adaptive.relative_bound`](Papers/MatrixQueries/Relative.lean#L56)
+
+## [Papers.MatrixQueries.Coarse](Papers/MatrixQueries/Coarse.lean)
+
+- [`Coarse.moment_two`](Papers/MatrixQueries/Coarse.lean#L10)
+- [`Coarse.tails`](Papers/MatrixQueries/Coarse.lean#L19)
+- [`Coarse.coarse`](Papers/MatrixQueries/Coarse.lean#L45)
+- [`Coarse.trial`](Papers/MatrixQueries/Coarse.lean#L60)
+- [`Coarse.single`](Papers/MatrixQueries/Coarse.lean#L63)
+
+## [Papers.MatrixQueries.Amplify](Papers/MatrixQueries/Amplify.lean)
+
+- [`Coarse.majority`](Papers/MatrixQueries/Amplify.lean#L13)
+- [`Coarse.trial_cont`](Papers/MatrixQueries/Amplify.lean#L71)
+- [`Coarse.claim4`](Papers/MatrixQueries/Amplify.lean#L86)
+
+## [Papers.MatrixQueries.Combined](Papers/MatrixQueries/Combined.lean)
+
+- [`Sign.Adaptive.vec`](Papers/MatrixQueries/Combined.lean#L12)
+- [`Sign.Adaptive.bridge`](Papers/MatrixQueries/Combined.lean#L14)
+- [`Sign.Adaptive.coarse_access`](Papers/MatrixQueries/Combined.lean#L20)
+- [`Sign.Adaptive.start`](Papers/MatrixQueries/Combined.lean#L25)
+- [`Sign.Adaptive.conditional`](Papers/MatrixQueries/Combined.lean#L32)
+- [`Sign.Adaptive.total`](Papers/MatrixQueries/Combined.lean#L62)
+
+## [Papers.MatrixQueries.Rates](Papers/MatrixQueries/Rates.lean)
+
+- [`Sign.Adaptive.logs`](Papers/MatrixQueries/Rates.lean#L8)
+- [`Sign.Adaptive.divisor`](Papers/MatrixQueries/Rates.lean#L11)
+- [`Sign.Adaptive.sampleCount`](Papers/MatrixQueries/Rates.lean#L12)
+- [`Sign.Adaptive.rightCount`](Papers/MatrixQueries/Rates.lean#L13)
+- [`Sign.Adaptive.leftCount`](Papers/MatrixQueries/Rates.lean#L14)
+- [`Sign.Adaptive.ceiling_bounds`](Papers/MatrixQueries/Rates.lean#L16)
+- [`Sign.Adaptive.optimized`](Papers/MatrixQueries/Rates.lean#L34)
+
+## [Papers.MatrixQueries.EndToEnd](Papers/MatrixQueries/EndToEnd.lean)
+
+- [`Sign.Adaptive.theorem1`](Papers/MatrixQueries/EndToEnd.lean#L15)

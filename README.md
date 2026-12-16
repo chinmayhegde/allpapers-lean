@@ -4,7 +4,7 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-71 direct · 117 partial · 39 corrected · 3 refuted · 39 open
+73 direct · 117 partial · 40 corrected · 3 refuted · 36 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
 
@@ -14,7 +14,7 @@ The [ApproxModels update](ApproxModels/Papers/ApproxModels/README.md) proves the
 
 The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive head boosting and AS-IHT error bounds, checks counterexamples to the printed guarantees and repairs the histogram tail search.
 
-The [MatrixQueries update](MatrixQueries/Papers/MatrixQueries/README.md) proves sign and scalar query guarantees, corrects a fourth-moment calculation and checks adaptive filtering estimates.
+The [MatrixQueries update](MatrixQueries/Papers/MatrixQueries/README.md) proves adaptive filtering and Gaussian initialization, corrects the binary search and verifies the resulting (3+ε) approximation guarantee.
 
 The [LowRank update](LowRank/Papers/LowRank/README.md) proves exact truncation and singular-value perturbation, checks two counterexamples and derives a corrected PSD descent rate.
 
@@ -54,4 +54,4 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [On The Computational Complexity of Self-Attention](Attention/README.md) | 6 | 144 | Pass | `bf990e89fd3c0d7d` |
 | [On The Fine-Grained Hardness of Inverting Generative Models](Inversion/README.md) | 3 | 49 | Pass | `75d76b9ce3699b9c` |
 | [Agnostic Active Learning of Single Index Models with Linear Sample Complexity](SingleIndex/README.md) | 76 | 1,941 | Pass | `4ef8d7a0061094a2` |
-| [Query Efficient Structured Matrix Learning](MatrixQueries/README.md) | 48 | 1,284 | Pass | `bd171ad384a5a0a7` |
+| [Query Efficient Structured Matrix Learning](MatrixQueries/README.md) | 62 | 1,510 | Pass | `ebcdbd4fd923b90e` |

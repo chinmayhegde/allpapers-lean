@@ -78,3 +78,11 @@ Base `8d1d37269ce5d4c39f7f62cc89368275c62004f0`. Open 45 → 39, partial 116 →
 - [Corrections to Theorems 23, 24 and 27](ApproxModels/Papers/ApproxModels/README.md) retain the linear term at B = k, require enough rows for exact completion and count the zero-budget state.
 - Theorems 1 and 37 moved to partial. Fact 6 and Theorem 36 gained finite Gaussian sampling and full query bounds. Uniform ℓ₂ recovery includes noiseless convergence, with doubled head sparsity and an explicit row bound. RIP-1, general flow integrality, efficient solver time and control of intermediate dynamic ranges remain. Next rotate to MatrixQueries adaptive sampling or LowRank sensing concentration.
 - [Lean 4.19.0 audit](ApproxModels/verification.txt) passed for 52 modules and 1,616 declarations with only the three permitted axioms. Root index and whitespace checks passed.
+
+## 2026-12-16 · MatrixQueries, adaptive approximation
+
+Base `689e34cdcd4a02dcfd37dad343f6d2232769d0e2`. Open 39 → 36, partial 117 → 117, direct 71 → 73, corrected 39 → 40, refuted 3 unchanged.
+
+- [Theorem 3 and Claim 4](MatrixQueries/Coverage.md) now match directly. Proved adaptive sampling and selection with a shared left sketch, a right-query decision tree, explicit optimized widths and two-column Gaussian median initialization. Claim 3 remains partial at squared constants 6 instead of 2.
+- [Theorem 1](MatrixQueries/Papers/MatrixQueries/README.md) has a checked correction. Algorithm 4 can return zero outside the family. Its proof also misses the terminal point and drops ε²/576. The revised search checks the final index and uses threshold 3+ε/5. The combined bound gives (3+ε)OPT with total failure at most δ.
+- [Lean 4.19.0](MatrixQueries/verification.txt) passed for 62 modules and 1,510 declarations with only the three permitted axioms. Root index and whitespace checks passed. Next rotate to LowRank or Subspaces. For MatrixQueries check the dimension-dependent prefactor in Lemma 3 and adaptive Gaussian conditioning in Lemma 4.

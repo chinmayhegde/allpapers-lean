@@ -12,3 +12,17 @@ import Papers.MatrixQueries.Median
 import Papers.MatrixQueries.VMV
 import Papers.MatrixQueries.Reuse
 import Papers.MatrixQueries.Sampling
+import Papers.MatrixQueries.Grid
+import Papers.MatrixQueries.Search
+import Papers.MatrixQueries.Draws
+import Papers.MatrixQueries.Decision
+import Papers.MatrixQueries.Round
+import Papers.MatrixQueries.Loop
+import Papers.MatrixQueries.Budget
+import Papers.MatrixQueries.Queries
+import Papers.MatrixQueries.Relative
+import Papers.MatrixQueries.Coarse
+import Papers.MatrixQueries.Amplify
+import Papers.MatrixQueries.Combined
+import Papers.MatrixQueries.Rates
+import Papers.MatrixQueries.EndToEnd

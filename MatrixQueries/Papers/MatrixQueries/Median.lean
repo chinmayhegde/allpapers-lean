@@ -17,11 +17,11 @@ theorem eligible_mem (ht : 0 < T) (f : Fin T → ℝ) : (eligible f).Nonempty :=
 
 def median (ht : 0 < T) (f : Fin T → ℝ) := f (pick (eligible_mem ht f) f)
 
-theorem median_good (ht : 0 < T) (f : Fin T → ℝ) (ε D : ℝ)
-    (h : 2*(univ.filter fun i => ¬within ε D (f i)).card < T) :
-    within ε D (median ht f) := by
-  let G := univ.filter fun i => within ε D (f i)
-  have e : G.card + (univ.filter fun i => ¬within ε D (f i)).card = T := by
+theorem median_interval (ht : 0 < T) (f : Fin T → ℝ) (L U : ℝ)
+    (h : 2*(univ.filter fun i => ¬(L ≤ f i ∧ f i ≤ U)).card < T) :
+    L ≤ median ht f ∧ median ht f ≤ U := by
+  let G := univ.filter fun i => L ≤ f i ∧ f i ≤ U
+  have e : G.card + (univ.filter fun i => ¬(L ≤ f i ∧ f i ≤ U)).card = T := by
     unfold G
     rw [filter_card_add_filter_neg_card_eq_card,card_univ,Fintype.card_fin]
   have hg : T ≤ 2*G.card := by omega
@@ -33,12 +33,18 @@ theorem median_good (ht : 0 < T) (f : Fin T → ℝ) (ε D : ℝ)
   have hj : j ∈ eligible f ∧ ∀ k ∈ eligible f, f j ≤ f k :=
     ((eligible f).exists_min_image f (eligible_mem ht f)).choose_spec
   refine ⟨?_,(hj.2 i he).trans (mem_filter.mp hi).2.2⟩
-  change (1-ε/4)*D ≤ f j
+  change L ≤ f j
   by_contra! bad
-  have sub : (univ.filter fun k => f k ≤ f j) ⊆ univ.filter fun k => ¬within ε D (f k) := by
+  have sub : (univ.filter fun k => f k ≤ f j) ⊆ univ.filter fun k => ¬(L ≤ f k ∧ f k ≤ U) := by
     intro k hk
     exact mem_filter.mpr ⟨mem_univ _,fun good => (not_le.mpr bad) (good.1.trans (mem_filter.mp hk).2)⟩
   exact (not_le.mpr h) ((mem_filter.mp hj.1).2.trans (Nat.mul_le_mul_left 2 (card_le_card sub)))
+
+theorem median_good (ht : 0 < T) (f : Fin T → ℝ) (ε D : ℝ)
+    (h : 2*(univ.filter fun i => ¬within ε D (f i)).card < T) :
+    within ε D (median ht f) := by
+  apply median_interval ht f ((1-ε/4)*D) ((1+ε/4)*D)
+  convert h using 4
 
 /-- A product test for a bad majority. Each failure multiplies the test
 by two and each success halves it. -/

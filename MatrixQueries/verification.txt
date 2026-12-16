@@ -1,5 +1,5 @@
-✔ [2591/2593] Built Papers.MatrixQueries.Sampling
-✔ [2592/2593] Built Papers
+✔ [2606/2608] Built Papers.MatrixQueries.EndToEnd
+✔ [2607/2608] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Graph.Boost 33
@@ -33,7 +33,7 @@ AUDIT Papers.Graph.Sampling 6
 AUDIT Papers.Graph.Growth.Uniform 15
 AUDIT Papers.Graph.Growth.IID 17
 AUDIT Papers.Embedding 18
-AUDIT Papers.MatrixQueries.Sketch 9
+AUDIT Papers.MatrixQueries.Sketch 12
 AUDIT Papers.MatrixQueries.Main 9
 AUDIT Papers.MatrixQueries.Uniform 20
 AUDIT Papers.MatrixQueries.Bits 12
@@ -44,10 +44,24 @@ AUDIT Papers.MatrixQueries.Batches 8
 AUDIT Papers.MatrixQueries.Filter 8
 AUDIT Papers.MatrixQueries.Bilinear 9
 AUDIT Papers.MatrixQueries.Averaging 10
-AUDIT Papers.MatrixQueries.Median 8
+AUDIT Papers.MatrixQueries.Median 9
 AUDIT Papers.MatrixQueries.VMV 5
 AUDIT Papers.MatrixQueries.Reuse 5
 AUDIT Papers.MatrixQueries.Sampling 5
+AUDIT Papers.MatrixQueries.Grid 49
+AUDIT Papers.MatrixQueries.Search 12
+AUDIT Papers.MatrixQueries.Draws 10
+AUDIT Papers.MatrixQueries.Decision 18
+AUDIT Papers.MatrixQueries.Round 13
+AUDIT Papers.MatrixQueries.Loop 16
+AUDIT Papers.MatrixQueries.Budget 6
+AUDIT Papers.MatrixQueries.Queries 57
+AUDIT Papers.MatrixQueries.Relative 10
+AUDIT Papers.MatrixQueries.Coarse 7
+AUDIT Papers.MatrixQueries.Amplify 3
+AUDIT Papers.MatrixQueries.Combined 8
+AUDIT Papers.MatrixQueries.Rates 11
+AUDIT Papers.MatrixQueries.EndToEnd 2
 AUDIT Papers 0
-Checked 1284 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 48 Lean modules compiled and audited.
+Checked 1510 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 62 Lean modules compiled and audited.
