@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-46 direct · 125 partial · 25 corrected · 3 refuted · 70 open
+51 direct · 123 partial · 31 corrected · 3 refuted · 61 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [Subspaces update](Subspaces/Papers/Subspaces/README.md) proves recursive head boosting and AS-IHT error bounds, checks counterexamples to the printed guarantees and repairs the histogram tail search.
 
 The [MatrixQueries update](MatrixQueries/Papers/MatrixQueries/README.md) proves sign and scalar query guarantees, corrects a fourth-moment calculation and checks adaptive filtering estimates.
 
@@ -34,7 +36,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [NuMax: A Convex Approach for Learning Near-Isometric Linear Embeddings](NuMax/README.md) | 40 | 1,208 | Pass | `1f67b0b0583c366a` |
 | [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 33 | 1,142 | Pass | `3bc6d69abb7e8895` |
 | [A Nearly-Linear Time Framework for Graph-Structured Sparsity](Graph/README.md) | 52 | 1,949 | Pass | `9fc0c21e62a8017d` |
-| [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 35 | 1,158 | Pass | `a635fdcfcf7d8414` |
+| [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 42 | 1,346 | Pass | `9534be9bb5534a39` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
 | [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 48 | 1,340 | Pass | `ba2329c6ef5a8243` |
 | [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 12 | 107 | Pass | `de3d4f6c755d5cc2` |

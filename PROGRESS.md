@@ -42,4 +42,12 @@ Base `e3c4eaabbc9ac4424690bf973db2a4b9a0c29abf`. Open 72 → 70, partial 127 →
 - [Fact 1 and Claim 2](MatrixQueries/Papers/MatrixQueries/README.md) have corrected budgets. One sign column can fail surely under the printed log threshold. Theorem 3 gained right detection, left reuse, sampling without replacement and shrinkage. The adaptive loop and optimized cost remain partial.
 - [Lean 4.19.0 audit](MatrixQueries/verification.txt) passed for 48 modules and 1,284 declarations using only the allowed axioms. The root index and whitespace checks passed.
 
-Next target is Subspaces, especially Theorems 5–9 and Lemma 13. Then rotate through ApproxModels and Depth.
+## 2026-12-16 · Subspaces
+
+Base `764964c2cbe436fa79f6aaa8a428a633ba8a9478`. Open 70 → 61, partial 125 → 123, direct 46 → 51, corrected 25 → 31, refuted 3 unchanged.
+
+- [Theorem 10, Corollary 15 and Lemmas 20–22](Subspaces/Coverage.md) now match directly. Algorithms 1 and 2 have model-level proofs, exact call counts and explicit boosted recovery parameters. Theorems 5 and 17 still use a supplied positive-noise budget.
+- [Checked corrections](Subspaces/Papers/Subspaces/README.md) cover the sign and domain failures in Theorem 9, Lemmas 12–13 and Claim 14, the two-line obstruction in Theorem 16, the penalty endpoint in Theorem 23 and the linear tour in Lemma 24. Theorems 6, 7 and 18 retain algorithmic gaps including the fast SVD and histogram oracles.
+- [Lean 4.19.0 audit](Subspaces/verification.txt) passed for 42 modules and 1,346 declarations using only the three allowed axioms. The root index and whitespace checks passed.
+
+Next rotate through ApproxModels and Depth. On returning to Subspaces, connect cyclic windows to the rectangle reconstruction in Lemma 25 and the head search in Theorem 26.

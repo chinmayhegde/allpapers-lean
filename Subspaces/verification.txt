@@ -1,38 +1,5 @@
-✔ [2542/2579] Built Papers.Core
-✔ [2544/2579] Built Papers.Graph.Audit
-✔ [2545/2579] Built Papers.Rate
-✔ [2546/2579] Built Papers.Graph.Events
-✔ [2547/2579] Built Papers.Graph.Growth.Forest
-✔ [2548/2579] Built Papers.ModelCS.Deterministic
-✔ [2549/2579] Built Papers.Ball
-✔ [2551/2579] Built Papers.Graph.Boost
-✔ [2552/2579] Built Papers.Graph.Search
-✔ [2553/2579] Built Papers.Graph.Heap
-✔ [2554/2579] Built Papers.Graph.Growth.Expand
-✔ [2555/2579] Built Papers.Graph.Growth.Charge
-✔ [2556/2579] Built Papers.Restricted
-✔ [2557/2579] Built Papers.Graph.Growth.Net
-✔ [2558/2579] Built Papers.Graph.Growth.Gaussian
-✔ [2559/2579] Built Papers.Graph.Dual
-✔ [2560/2579] Built Papers.Graph.Runtime
-✔ [2561/2579] Built Papers.Graph.Growth.Prune
-✔ [2562/2579] Built Papers.Graph.Growth.Algorithm
-✔ [2563/2579] Built Papers.ApproxModels.Main
-✔ [2564/2579] Built Papers.Graph.Growth.Progress
-✔ [2565/2579] Built Papers.Graph.Recovery
-✔ [2566/2579] Built Papers.Subspaces.Main
-✔ [2567/2579] Built Papers.Graph.Forest
-✔ [2568/2579] Built Papers.Graph.Tour
-✔ [2569/2579] Built Papers.Graph.Cuts
-✔ [2570/2579] Built Papers.Graph.Decoder
-✔ [2571/2579] Built Papers.Graph.Coding
-✔ [2572/2579] Built Papers.Graph.Certified
-✔ [2573/2579] Built Papers.Graph.Sampling
-✔ [2574/2579] Built Papers.Graph.Growth.Recovery
-✔ [2575/2579] Built Papers.Graph.Growth.Uniform
-✔ [2576/2579] Built Papers.Graph.Growth.IID
-✔ [2577/2579] Built Papers.Embedding
-✔ [2578/2579] Built Papers
+✔ [2584/2586] Built Papers.Subspaces.Histogram
+✔ [2585/2586] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Graph.Boost 33
@@ -68,6 +35,13 @@ AUDIT Papers.Graph.Growth.IID 17
 AUDIT Papers.Embedding 18
 AUDIT Papers.Rate 2
 AUDIT Papers.Subspaces.Main 14
+AUDIT Papers.Subspaces.Models 56
+AUDIT Papers.Subspaces.Iteration 24
+AUDIT Papers.Subspaces.Recovery 37
+AUDIT Papers.Subspaces.Counterexamples 9
+AUDIT Papers.Subspaces.Histogram 39
+AUDIT Papers.Subspaces.LowRank 14
+AUDIT Papers.Subspaces.Windows 9
 AUDIT Papers 0
-Checked 1158 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 35 Lean modules compiled and audited.
+Checked 1346 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 42 Lean modules compiled and audited.

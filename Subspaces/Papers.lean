@@ -1,2 +1,9 @@
 import Papers.Embedding
 import Papers.Subspaces.Main
+import Papers.Subspaces.Models
+import Papers.Subspaces.Iteration
+import Papers.Subspaces.Recovery
+import Papers.Subspaces.Counterexamples
+import Papers.Subspaces.Histogram
+import Papers.Subspaces.LowRank
+import Papers.Subspaces.Windows
