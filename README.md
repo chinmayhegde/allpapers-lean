@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-32 direct · 131 partial · 14 corrected · 3 refuted · 89 open
+35 direct · 126 partial · 17 corrected · 3 refuted · 88 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [Incoherent update](Incoherent/Papers/Incoherent/README.md) proves sparse SPIN recovery, corrects noisy bounds and gives a conditional random measurement result. See [progress](PROGRESS.md) for the remaining gaps.
 
 The [SingleIndex update](SingleIndex/Papers/SingleIndex/README.md) extends the independent export at `af0c9f8`. The [statement map](SingleIndex/Coverage.md) now links all 26 surveyed labels to proofs, including two counterexamples for unrestricted process bounds. The [estimator guarantees](SingleIndex/Papers/SingleIndex/Guarantees.lean) apply to an orthonormal-column design with nonzero rows and explicit sample conditions.
 
@@ -19,7 +21,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | Paper | Modules | Audited declarations | Build | SHA-256 prefix |
 | --- | ---: | ---: | --- | --- |
 | [Model-Based Compressive Sensing](ModelCS/README.md) | 38 | 1,181 | Pass | `ad1a1b641fca9e98` |
-| [Signal Recovery on Incoherent Manifolds](Incoherent/README.md) | 3 | 24 | Pass | `da9a69f8e46f777d` |
+| [Signal Recovery on Incoherent Manifolds](Incoherent/README.md) | 10 | 173 | Pass | `d2d6dfbdc33cbb07` |
 | [Nearly Linear-Time Model-Based Compressive Sensing](Tree/README.md) | 3 | 87 | Pass | `d6c95d2d1bf9fec0` |
 | [NuMax: A Convex Approach for Learning Near-Isometric Linear Embeddings](NuMax/README.md) | 40 | 1,208 | Pass | `1f67b0b0583c366a` |
 | [Approximation Algorithms for Model-Based Compressive Sensing](ApproxModels/README.md) | 33 | 1,142 | Pass | `3bc6d69abb7e8895` |
