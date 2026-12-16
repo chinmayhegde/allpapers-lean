@@ -1,11 +1,24 @@
-✔ [2011/2015] Built Papers.Core
-✔ [2012/2015] Built Papers.Rate
-✔ [2013/2015] Built Papers.LowRank.Main
-✔ [2014/2015] Built Papers
+✔ [2127/2136] Built Papers.LowRank.Truncation
+✔ [2128/2136] Built Papers.LowRank.Weyl
+✔ [2129/2136] Built Papers.LowRank.Oversampling
+✔ [2130/2136] Built Papers.LowRank.Failure
+✔ [2131/2136] Built Papers.LowRank.Descent
+✔ [2132/2136] Built Papers.LowRank.Rates
+✔ [2133/2136] Built Papers.LowRank.Scores
+✔ [2134/2136] Built Papers.LowRank.Curvature
+✔ [2135/2136] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Rate 2
 AUDIT Papers.LowRank.Main 4
+AUDIT Papers.LowRank.Truncation 9
+AUDIT Papers.LowRank.Oversampling 9
+AUDIT Papers.LowRank.Failure 14
+AUDIT Papers.LowRank.Descent 13
+AUDIT Papers.LowRank.Rates 6
+AUDIT Papers.LowRank.Weyl 27
+AUDIT Papers.LowRank.Scores 10
+AUDIT Papers.LowRank.Curvature 5
 AUDIT Papers 0
-Checked 14 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 4 Lean modules compiled and audited.
+Checked 107 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 12 Lean modules compiled and audited.

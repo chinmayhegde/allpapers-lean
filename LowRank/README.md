@@ -1,8 +1,8 @@
 # Fast Low-Rank Matrix Estimation without the Condition Number
 
-[Original paper](https://arxiv.org/pdf/1712.03281) · [Proof notes](Papers/LowRank/README.md) · [Main module](Papers/LowRank/Main.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
+[Original paper](https://arxiv.org/pdf/1712.03281) · [Proof notes](Papers/LowRank/README.md) · [All modules](Papers.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
 
-0 direct · 3 partial · 0 corrected · 0 refuted · 11 open
+2 direct · 5 partial · 2 corrected · 0 refuted · 5 open
 
 This folder is an independent Lean 4.19.0 project. It includes its shared proofs, the Mathlib revision lock and a kernel dependency audit. The counts classify surveyed source labels. A successful build verifies only the declarations in this project. See the proof notes for corrected claims and limitations.
 

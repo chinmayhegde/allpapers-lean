@@ -4,9 +4,11 @@ Each of the 21 paper folders builds independently against the pinned Lean 4.19.0
 
 ## Source coverage
 
-42 direct · 125 partial · 21 corrected · 3 refuted · 78 open
+44 direct · 127 partial · 23 corrected · 3 refuted · 72 open
 
 These are counts of surveyed source statements. A partial result can still have a completely checked Lean proof. Its hypotheses, conclusion or rate differ from the published result. Corrected entries prove a revised claim, and refuted entries record counterexamples. No paper is certified complete as printed.
+
+The [LowRank update](LowRank/Papers/LowRank/README.md) proves exact truncation and singular-value perturbation, checks two counterexamples and derives a corrected PSD descent rate.
 
 The [Tree update](Tree/Papers/Tree/README.md) covers the head and tail approximation guarantees, corrects the Pareto discontinuity rule and checks a counterexample to the printed scan.
 
@@ -33,7 +35,7 @@ Run `python3 scripts/check_index.py` at the repository root to compare sources, 
 | [Fast Recovery from a Union of Subspaces](Subspaces/README.md) | 35 | 1,158 | Pass | `a635fdcfcf7d8414` |
 | [Collaborative Deep Learning in Fixed Topology Networks](Consensus/README.md) | 12 | 192 | Pass | `690afa798397de25` |
 | [Fast, Sample-Efficient Algorithms for Structured Phase Retrieval](StructuredPhase/README.md) | 48 | 1,340 | Pass | `ba2329c6ef5a8243` |
-| [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 4 | 14 | Pass | `f6d8c12cbdd92dfb` |
+| [Fast Low-Rank Matrix Estimation without the Condition Number](LowRank/README.md) | 12 | 107 | Pass | `de3d4f6c755d5cc2` |
 | [Solving Linear Inverse Problems Using GAN Priors: An Algorithm with Provable Guarantees](GAN/README.md) | 42 | 1,206 | Pass | `cf0b53ab3b2e75df` |
 | [Phase Retrieval for Signals in Unions of Subspaces](UnionPhase/README.md) | 39 | 1,218 | Pass | `5c38c5875f35b2be` |
 | [Algorithmic Guarantees for Inverse Imaging with Untrained Network Priors](Untrained/README.md) | 48 | 1,304 | Pass | `05bd1cf74be61862` |

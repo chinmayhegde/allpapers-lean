@@ -26,4 +26,12 @@ Base `83ad86c78e952c8e613d6fa828bf6de65ae6e94d`. Open 86 → 78, partial 126 →
 - [Theorem 7](Tree/Papers/Tree/README.md) has the stated tail factor with a corrected scan. Algorithm 3 skips a necessary zero-price row on a three-node instance. The batched sweep proves row and interval correctness. Corollary 1 and Theorems 2, 4–7 remain partial pending implementation and cost proofs. Theorems 3 and 8 remain open.
 - [Lean 4.19.0 audit](Tree/verification.txt) passed for 14 modules and 403 declarations with only the three allowed axioms. Root index and whitespace checks passed.
 
-Next target is LowRank, especially Lemma 4 and Theorems 5 and 9. Then rotate through MatrixQueries, Subspaces, ApproxModels and Depth.
+## 2026-12-16 · LowRank
+
+Base `e8e671dcd99ced7d39555ad69017d5bc0d21ba43`. Open 78 → 72, partial 125 → 127, direct 42 → 44, corrected 21 → 23, refuted 3 unchanged.
+
+- [Lemmas 15 and 18](LowRank/Coverage.md) now match directly. Lemma 4 and Theorem 9 have [checked corrections](LowRank/Papers/LowRank/README.md). A diagonal projection refutes the tail-only bound and an allowed step gives ρ > 1. The PSD update contracts at m/M² with explicit oversampling under joint-space curvature.
+- Theorem 5 and Corollary 7 gained joint projection and changing-score estimates. Theorems 6, 8 and 10 moved to partial. Rotated approximate directions, sensing RIP probability, covariance concentration and log-determinant domain control remain unresolved.
+- [Lean 4.19.0 audit](LowRank/verification.txt) passed for 12 modules and 107 declarations using only the three allowed axioms. Root index and whitespace checks passed.
+
+Next target is MatrixQueries, starting with sign sketches and the detection and survival claims. Then rotate through Subspaces, ApproxModels and Depth.
