@@ -1,38 +1,5 @@
-✔ [2536/2579] Built Papers.Core
-✔ [2540/2579] Built Papers.Graph.Audit
-✔ [2541/2579] Built Papers.Graph.Events
-✔ [2542/2579] Built Papers.Graph.Growth.Forest
-✔ [2543/2579] Built Papers.ModelCS.Deterministic
-✔ [2544/2579] Built Papers.Graph.Boost
-✔ [2547/2579] Built Papers.Ball
-✔ [2548/2579] Built Papers.Graph.Search
-✔ [2549/2579] Built Papers.Graph.Heap
-✔ [2550/2579] Built Papers.Graph.Growth.Expand
-✔ [2552/2579] Built Papers.Graph.Growth.Charge
-✔ [2553/2579] Built Papers.Restricted
-✔ [2554/2579] Built Papers.Graph.Dual
-✔ [2555/2579] Built Papers.Graph.Growth.Net
-✔ [2557/2579] Built Papers.Graph.Runtime
-✔ [2559/2579] Built Papers.Graph.Growth.Prune
-✔ [2560/2579] Built Papers.Graph.Growth.Algorithm
-✔ [2561/2579] Built Papers.ApproxModels.Main
-✔ [2562/2579] Built Papers.Graph.Growth.Gaussian
-✔ [2563/2579] Built Papers.Graph.Growth.Progress
-✔ [2564/2579] Built Papers.Graph.Recovery
-✔ [2565/2579] Built Papers.Graph.Forest
-✔ [2566/2579] Built Papers.Graph.Tour
-✔ [2567/2579] Built Papers.Graph.Cuts
-✔ [2568/2579] Built Papers.Graph.Decoder
-✔ [2569/2579] Built Papers.Graph.Coding
-✔ [2570/2579] Built Papers.Graph.Certified
-✔ [2571/2579] Built Papers.Graph.Sampling
-✔ [2572/2579] Built Papers.Graph.Growth.Recovery
-✔ [2573/2579] Built Papers.Graph.Growth.Uniform
-✔ [2574/2579] Built Papers.Graph.Growth.IID
-✔ [2575/2579] Built Papers.Embedding
-✔ [2576/2579] Built Papers.MatrixQueries.Sketch
-✔ [2577/2579] Built Papers.MatrixQueries.Main
-✔ [2578/2579] Built Papers
+✔ [2606/2608] Built Papers.MatrixQueries.EndToEnd
+✔ [2607/2608] Built Papers
 Build completed successfully.
 AUDIT Papers.Core 8
 AUDIT Papers.Graph.Boost 33
@@ -66,8 +33,35 @@ AUDIT Papers.Graph.Sampling 6
 AUDIT Papers.Graph.Growth.Uniform 15
 AUDIT Papers.Graph.Growth.IID 17
 AUDIT Papers.Embedding 18
-AUDIT Papers.MatrixQueries.Sketch 9
+AUDIT Papers.MatrixQueries.Sketch 12
 AUDIT Papers.MatrixQueries.Main 9
+AUDIT Papers.MatrixQueries.Uniform 20
+AUDIT Papers.MatrixQueries.Bits 12
+AUDIT Papers.MatrixQueries.Quadratic 7
+AUDIT Papers.MatrixQueries.SignSketch 17
+AUDIT Papers.MatrixQueries.Selection 10
+AUDIT Papers.MatrixQueries.Batches 8
+AUDIT Papers.MatrixQueries.Filter 8
+AUDIT Papers.MatrixQueries.Bilinear 9
+AUDIT Papers.MatrixQueries.Averaging 10
+AUDIT Papers.MatrixQueries.Median 9
+AUDIT Papers.MatrixQueries.VMV 5
+AUDIT Papers.MatrixQueries.Reuse 5
+AUDIT Papers.MatrixQueries.Sampling 5
+AUDIT Papers.MatrixQueries.Grid 49
+AUDIT Papers.MatrixQueries.Search 12
+AUDIT Papers.MatrixQueries.Draws 10
+AUDIT Papers.MatrixQueries.Decision 18
+AUDIT Papers.MatrixQueries.Round 13
+AUDIT Papers.MatrixQueries.Loop 16
+AUDIT Papers.MatrixQueries.Budget 6
+AUDIT Papers.MatrixQueries.Queries 57
+AUDIT Papers.MatrixQueries.Relative 10
+AUDIT Papers.MatrixQueries.Coarse 7
+AUDIT Papers.MatrixQueries.Amplify 3
+AUDIT Papers.MatrixQueries.Combined 8
+AUDIT Papers.MatrixQueries.Rates 11
+AUDIT Papers.MatrixQueries.EndToEnd 2
 AUDIT Papers 0
-Checked 1160 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
-All 35 Lean modules compiled and audited.
+Checked 1510 declarations including generated helpers. Axioms #[propext, Quot.sound, Classical.choice]
+All 62 Lean modules compiled and audited.

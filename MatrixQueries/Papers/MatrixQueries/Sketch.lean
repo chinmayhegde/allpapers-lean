@@ -10,24 +10,24 @@ def frob {W : Type} [Fintype W] (C : I → Vec W) := ∑ i, ‖C i‖^2
 
 def score (r : Fin n → V → ℝ) (C : I → Vec V) := frob (fun i => matrix r (C i))
 
-def exponent (a : ℝ) (x : Vec V) (r : Fin n → V → ℝ) :=
-  a/16*(n*(‖matrix r (‖x‖⁻¹ • x)‖^2-(1+a)))
+def tilted (t c : ℝ) (x : Vec V) (r : Fin n → V → ℝ) :=
+  t*(n*(‖matrix r (‖x‖⁻¹ • x)‖^2-c))
 
-theorem mgf_row (hn : 0 < n) (x : Vec V) (hx : x ≠ 0) (a : ℝ) :
-    (∫ r, exp (exponent a x r) ∂iid V n) = moment (a/16) (1+a)^n := by
+theorem row_integral (hn : 0 < n) (x : Vec V) (hx : x ≠ 0) (t c : ℝ) :
+    (∫ r, exp (tilted t c x r) ∂iid V n) = moment (t) c^n := by
   have h : ‖‖x‖⁻¹ • x‖ = 1 := by simp [norm_smul,Real.norm_eq_abs,(norm_pos_iff.mpr hx).ne']
   obtain ⟨m,l⟩ := iid_law V hn _ h
   rw [← product,← l,integral_map m.aemeasurable
-    (show Measurable (test (n := n) (a/16) (1+a)) by unfold test; fun_prop).aestronglyMeasurable]
+    (show Measurable (test (n := n) (t) c) by unfold test; fun_prop).aestronglyMeasurable]
   apply integral_congr_ae
   filter_upwards with r
-  change exp (exponent a x r) = test _ _ (whiten (matrix r (‖x‖⁻¹ • x)))
+  change exp (tilted t c x r) = test _ _ (whiten (matrix r (‖x‖⁻¹ • x)))
   rw [test,scaled,← mul_sub]; rfl
 
 /-- Jensen across rows of C, using their energy fractions. This avoids
 a union bound over rows, which would add a logarithmic factor. -/
-theorem one_tail (hn : 0 < n) (C : I → Vec V) (lo : -1 ≤ a) (hi : a ≤ 1) :
-    iid V n {r | 0 < a*(score r C-(1+a)*frob C)} ≤ rate n a := by
+theorem tilted_tail (hn : 0 < n) (C : I → Vec V) (t c : ℝ) (ht : t < 1/2) :
+    iid V n {r | 0 < t*(score r C-c*frob C)} ≤ ENNReal.ofReal (moment t c ^ n) := by
   classical
   by_cases all : ∀ i, C i = 0
   · simp [score,frob,all]
@@ -38,17 +38,16 @@ theorem one_tail (hn : 0 < n) (C : I → Vec V) (lo : -1 ≤ a) (hi : a ≤ 1) :
   let w := fun i => ‖C i‖^2/frob C
   have wp (i : I) (_ : i ∈ univ) : 0 ≤ w i := by unfold w; positivity
   have total : ∑ i, w i = 1 := by unfold w; rw [← sum_div]; exact div_self pos.ne'
-  let t := a/16
-  have p : 0 < moment t (1+a) := by
-    have : 0 < 1/2-t := by unfold t; linarith
+  have p : 0 < moment t c := by
+    have : 0 < 1/2-t := by linarith
     unfold moment; positivity
-  let f := fun i (r : Fin n → V → ℝ) => w i * exp (exponent a (C i) r)
-  have integral (i : I) : (∫ r, f i r ∂iid V n) = w i * moment t (1+a)^n := by
+  let f := fun i (r : Fin n → V → ℝ) => w i * exp (tilted t c (C i) r)
+  have integral (i : I) : (∫ r, f i r ∂iid V n) = w i * moment t c^n := by
     unfold f
     rw [integral_const_mul]
     by_cases h : C i = 0
     · simp [w,h]
-    rw [mgf_row hn _ h]
+    rw [row_integral hn _ h]
   have int (i : I) (_ : i ∈ univ) : Integrable (f i) (iid V n) := by
     by_cases h : C i = 0
     · simp [f,w,h]
@@ -65,29 +64,48 @@ theorem one_tail (hn : 0 < n) (C : I → Vec V) (lo : -1 ≤ a) (hi : a ≤ 1) :
   · apply measure_mono
     intro r bad
     suffices 1 ≤ F r by simpa using ENNReal.ofReal_le_ofReal this
-    apply le_trans _ (convexOn_exp.map_sum_le (p := fun i => exponent a (C i) r)
+    apply le_trans _ (convexOn_exp.map_sum_le (p := fun i => tilted t c (C i) r)
       wp total (fun _ _ => Set.mem_univ _))
     rw [Real.one_le_exp_iff]
-    have e (i : I) : w i • exponent a (C i) r =
-        (a/16*n/frob C)*(‖matrix r (C i)‖^2-(1+a)*‖C i‖^2) := by
+    have e (i : I) : w i • tilted t c (C i) r =
+        (t*n/frob C)*(‖matrix r (C i)‖^2-c*‖C i‖^2) := by
       by_cases h : C i = 0
       · simp [h,w]
       have hp := norm_pos_iff.mpr h
-      unfold exponent w
+      unfold tilted w
       rw [smul_eq_mul,map_smul,norm_smul,Real.norm_of_nonneg (by positivity)]
       field_simp
       ring
     simp_rw [e]
     rw [← mul_sum,sum_sub_distrib,← mul_sum]
-    change 0 ≤ a/16*n/frob C*(score r C-(1+a)*frob C)
-    change 0 < a*(score r C-(1+a)*frob C) at bad
+    change 0 ≤ t*n/frob C*(score r C-c*frob C)
+    change 0 < t*(score r C-c*frob C) at bad
     rw [div_mul_eq_mul_div,le_div_iff₀ pos]
     linarith only [mul_nonneg (Nat.cast_nonneg (α := ℝ) n) bad.le]
-  unfold F rate
-  rw [integral_finset_sum _ int,Real.exp_nat_mul]
+  unfold F
+  rw [integral_finset_sum _ int]
   simp_rw [integral]
   rw [← sum_mul,total,one_mul]
-  exact ENNReal.ofReal_le_ofReal (pow_le_pow_left₀ p.le (tilt lo hi) n)
+
+def exponent (a : ℝ) (x : Vec V) (r : Fin n → V → ℝ) :=
+  a/16*(n*(‖matrix r (‖x‖⁻¹ • x)‖^2-(1+a)))
+
+theorem mgf_row (hn : 0 < n) (x : Vec V) (hx : x ≠ 0) (a : ℝ) :
+    (∫ r, exp (exponent a x r) ∂iid V n) = moment (a/16) (1+a)^n := by
+  exact row_integral hn x hx _ _
+
+theorem one_tail (hn : 0 < n) (C : I → Vec V) (lo : -1 ≤ a) (hi : a ≤ 1) :
+    iid V n {r | 0 < a*(score r C-(1+a)*frob C)} ≤ rate n a := by
+  have hp : 0 ≤ moment (a/16) (1+a) := by unfold moment; positivity
+  unfold rate
+  rw [Real.exp_nat_mul]
+  refine le_trans ?_ ((tilted_tail hn C (a/16) (1+a) (by linarith)).trans
+    (ENNReal.ofReal_le_ofReal (pow_le_pow_left₀ hp (tilt lo hi) n)))
+  apply measure_mono
+  intro r h
+  change 0 < a*(score r C-(1+a)*frob C) at h
+  change 0 < a/16*(score r C-(1+a)*frob C)
+  linarith
 
 theorem sketch (hn : 0 < n) (C : I → Vec V) (ha : 0 < a) (hb : a ≤ 1) :
     iid V n {r | ¬((1-a)*frob C ≤ score r C ∧ score r C ≤ (1+a)*frob C)} ≤ 2*rate n a := by

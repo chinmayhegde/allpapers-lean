@@ -35,7 +35,19 @@ $$
 
 Exact convergence follows for $δ=0$. For squared projection error at most $ε$, replace the middle fraction with $(βδ/γ+βε)/(1-q)$. The paper describes a finite inner gradient loop empirically. It provides no uniform projection certificate for that loop. The exact projection theorem concerns Algorithm 1 as written.
 
-Source review complete
+## Why setting δ to zero alone is insufficient · 2026-12-16
+
+The statement on page 3 assumes ρ² ≤ γ. On page 4 the proof discards the additive δ/(ηγ) term before (2.6). A small fixed term does not vanish under iteration. The positive-slack counterexample above applies even with arbitrarily small absolute tolerance.
+
+There is a second issue. For any two distinct fixed outputs with difference v, setting δ = 0 while retaining the operator bound forces
+
+$$
+γ‖v‖² ≤ ‖Av‖² ≤ ρ²‖v‖² ≤ γ‖v‖².
+$$
+
+[Boundary.lean](Boundary.lean) proves that this equality has probability zero for the stated Gaussian matrix at every positive measurement count. Normalize v and use the independent Gaussian law of the scaled measurements. Conditional on the other coordinates, the first Gaussian coordinate has at most two possible values on a fixed squared-norm level set. Fubini gives measure zero. Thus `zero_slack_obstruction` forces p+q ≥ 1 for a nontrivial range. The conditional implication in `zero_slack` is valid but cannot yield a positive Gaussian probability guarantee with this ordering.
+
+The useful replacement is [theorem22 and gaussian](Recovery.lean). Control only the secants with upper constant β < 2γ. For the Gaussian specialization a finite subspace cover and distortion below 1/3 suffice with the explicit failure bound there. These are stronger geometric requirements than differentiability. The result concerns the theoretical guarantee. It does not test the reported experiments.
 
 Build from the repository root with `lake build Papers.GAN.Main`.
 

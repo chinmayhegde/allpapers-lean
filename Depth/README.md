@@ -1,8 +1,8 @@
 # Implicit Sparse Regularization: The Impact of Depth and Early Stopping
 
-[Original paper](https://arxiv.org/pdf/2108.05574) · [Proof notes](Papers/Depth/README.md) · [Main module](Papers/Depth/Main.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
+[Original paper](https://arxiv.org/pdf/2108.05574) · [Proof notes](Papers/Depth/README.md) · [Main module](Papers/Depth/Main.lean) · [Noiseless rates](Papers/Depth/Hitting.lean) · [Noisy rates](Papers/Depth/Overall.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
 
-0 direct · 4 partial · 0 corrected · 0 refuted · 19 open
+9 direct · 2 partial · 2 corrected · 0 refuted · 10 open
 
 This folder is an independent Lean 4.19.0 project. It includes its shared proofs, the Mathlib revision lock and a kernel dependency audit. The counts classify surveyed source labels. A successful build verifies only the declarations in this project. See the proof notes for corrected claims and limitations.
 

@@ -1,8 +1,8 @@
 # Fast Recovery from a Union of Subspaces
 
-[Original paper](https://chinmayhegde.github.io/assets/papers/structured_subspaces.pdf) · [Proof notes](Papers/Subspaces/README.md) · [Main module](Papers/Subspaces/Main.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
+[Original paper](https://chinmayhegde.github.io/assets/papers/structured_subspaces.pdf) · [Proof notes](Papers/Subspaces/README.md) · [Recovery](Papers/Subspaces/Recovery.lean) · [Histogram tail](Papers/Subspaces/Histogram.lean) · [Histogram head](Papers/Subspaces/Head.lean) · [Grid projections](Papers/Subspaces/ProjectionPair.lean) · [Statement map](Coverage.md) · [All declarations](Inventory.md)
 
-0 direct · 7 partial · 1 corrected · 0 refuted · 15 open
+5 direct · 7 partial · 9 corrected · 0 refuted · 2 open
 
 This folder is an independent Lean 4.19.0 project. It includes its shared proofs, the Mathlib revision lock and a kernel dependency audit. The counts classify surveyed source labels. A successful build verifies only the declarations in this project. See the proof notes for corrected claims and limitations.
 
